@@ -23,6 +23,7 @@ SkillSync combines an **agentic AI system** with **intuitive user interfaces** t
 ✅ **Organizations** get intelligence on skill gaps, workforce capabilities, and training needs  
 
 ---
+<img width="1908" height="1064" alt="Benefits" src="https://github.com/user-attachments/assets/0fb724c8-b4c8-423d-8fb3-9def1dadc7a8" />
 
 ## 🏗️ Architecture Overview
 
@@ -65,6 +66,7 @@ SkillSync/
 - 💼 **Project Marketplace** — Browse, claim, and manage assignments
 - 🔄 **Pulse Cards** — Receive real-time feedback and coaching from managers
 - 📊 **Personal Dashboard** — Track assignments, skills, and progress
+<img width="1345" height="1196" alt="Employee Ai " src="https://github.com/user-attachments/assets/6e76d432-84b6-44f4-9987-486139a6770b" />
 
 ### For Managers & Admins
 - 👥 **Workforce Analytics** — Real-time visibility into skills, availability, and workload
@@ -72,6 +74,7 @@ SkillSync/
 - 🎓 **Skill Inventory** — Comprehensive employee capability mapping
 - 🏢 **Industry Templates** — Pre-built skill taxonomies for 15+ industries
 - 🔐 **Multi-Tenant Setup** — Isolate companies and manage deployments
+<img width="1234" height="1110" alt="insights" src="https://github.com/user-attachments/assets/5e30f98e-3553-4cf5-b6a2-b916397a8e64" />
 
 ### For the Organization
 - 🤖 **AI-Driven Routing** — Automatic task-to-employee matching when work goes unclaimed
@@ -84,8 +87,8 @@ SkillSync/
 
 ## 📊 Visual Overview
 
-![Skills Matching](Landing%20page/public/image1.png)
-![Task Management](Landing%20page/public/image2.png)
+
+
 ![Workload Distribution](Landing%20page/public/image3.png)
 
 ---
@@ -135,6 +138,7 @@ npm run deploy   # Deploys to AWS (requires AWS credentials)
 Refer to individual service READMEs for configuration details.
 
 ---
+<img width="1908" height="1200" alt="Landing Page" src="https://github.com/user-attachments/assets/4a5c2778-e099-4b3c-bc69-04410abad066" />
 
 ## 📁 Service Catalog
 
@@ -210,6 +214,7 @@ Detailed deployment guides are in each service folder.
 - **Comprehensive Testing** — Unit, integration, and deployment validation scripts included
 
 ---
+
 
 ## 👥 Contributing
 
