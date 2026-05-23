@@ -1,0 +1,19 @@
+{
+  "name": "skillsync-employee-profile-api",
+  "version": "1.0.0",
+  "description": "SkillSync Employee Profile Management API",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": {
+    "build": "node build.mjs",
+    "deploy": "npm run build && aws lambda update-function-code --function-name skillsync-employee-profile-api --zip-file fileb://skillsync-employee-profile-api.zip --region us-east-1"
+  },
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.0.0",
+    "@aws-sdk/client-lambda": "^3.0.0",
+    "@aws-sdk/lib-dynamodb": "^3.0.0"
+  },
+  "devDependencies": {
+    "archiver": "^7.0.0"
+  }
+}

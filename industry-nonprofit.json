@@ -1,0 +1,74 @@
+{
+  "industry_id": {"S": "nonprofit"},
+  "industry_name": {"S": "Non-profit & Government"},
+  "default_departments": {
+    "L": [
+      {"S": "Community Outreach & Engagement"},
+      {"S": "Service Delivery & Case Management"},
+      {"S": "Youth & Education Programmes"},
+      {"S": "Health & Wellbeing Services"},
+      {"S": "Advocacy & Campaigning"},
+      {"S": "Research & Policy Development"},
+      {"S": "Volunteer Coordination"},
+      {"S": "Individual Giving & Donations"},
+      {"S": "Corporate Partnerships"},
+      {"S": "Grant Writing & Applications"},
+      {"S": "Events & Fundraising Campaigns"},
+      {"S": "Donor Relations & Stewardship"},
+      {"S": "Legacy & Major Gifts"},
+      {"S": "Finance & Accounting"},
+      {"S": "HR & People Management"},
+      {"S": "IT & Digital Services"},
+      {"S": "Communications & Marketing"},
+      {"S": "Governance & Compliance"},
+      {"S": "Facilities & Administration"}
+    ]
+  },
+  "default_skills": {
+    "L": [
+      {"S": "Program Development|||Program & Policy"},
+      {"S": "Policy Writing|||Program & Policy"},
+      {"S": "Grant Writing|||Program & Policy"},
+      {"S": "Program Evaluation|||Program & Policy"},
+      {"S": "Community Engagement|||Community & Outreach"},
+      {"S": "Volunteer Management|||Community & Outreach"},
+      {"S": "Outreach Programs|||Community & Outreach"},
+      {"S": "Event Planning|||Community & Outreach"},
+      {"S": "Grant Writing|||Finance & Grants"},
+      {"S": "Budgeting & Forecasting|||Finance & Grants"},
+      {"S": "Financial Reporting|||Finance & Grants"},
+      {"S": "Donor Management|||Finance & Grants"},
+      {"S": "Fundraising|||Finance & Grants"},
+      {"S": "Public Relations|||Communications & PR"},
+      {"S": "Social Media Strategy|||Communications & PR"},
+      {"S": "Content Marketing|||Communications & PR"},
+      {"S": "Press Releases|||Communications & PR"},
+      {"S": "Stakeholder Communication|||Communications & PR"},
+      {"S": "Project Management|||Administration"},
+      {"S": "Database Management|||Administration"},
+      {"S": "Office Administration|||Administration"},
+      {"S": "CRM Systems|||Administration"},
+      {"S": "Website Management|||IT & Digital"},
+      {"S": "Digital Marketing|||IT & Digital"},
+      {"S": "Data Analytics|||IT & Digital"},
+      {"S": "IT Support|||IT & Digital"},
+      {"S": "Communication|||Professional Skills"},
+      {"S": "Leadership|||Professional Skills"},
+      {"S": "Problem Solving|||Professional Skills"},
+      {"S": "Time Management|||Professional Skills"},
+      {"S": "Emotional Intelligence|||Professional Skills"}
+    ]
+  },
+  "default_task_types": {
+    "L": [
+      {"S": "Programme Delivery"},
+      {"S": "Case Management"},
+      {"S": "Fundraising"},
+      {"S": "Grant Writing"},
+      {"S": "Community Engagement"},
+      {"S": "Event Planning"},
+      {"S": "Administrative Task"},
+      {"S": "Meeting"}
+    ]
+  }
+}

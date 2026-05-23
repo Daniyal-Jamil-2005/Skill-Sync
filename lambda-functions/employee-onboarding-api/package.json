@@ -1,0 +1,20 @@
+{
+  "name": "employee-onboarding-api",
+  "version": "1.0.0",
+  "description": "Employee onboarding Lambda function",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": {
+    "build": "node build.mjs",
+    "deploy": "npm run build && aws lambda update-function-code --function-name employee-onboarding-api --zip-file fileb://employee-onboarding-api.zip --region us-east-1"
+  },
+  "dependencies": {
+    "@aws-sdk/client-cognito-identity-provider": "^3.0.0",
+    "@aws-sdk/client-dynamodb": "^3.0.0",
+    "@aws-sdk/lib-dynamodb": "^3.0.0",
+    "@aws-sdk/client-lambda": "^3.0.0"
+  },
+  "devDependencies": {
+    "archiver": "^7.0.0"
+  }
+}
