@@ -17,3 +17,5 @@ Skill Sync is an AWS-backed workforce orchestration platform with Lambda-based A
 ## Build and deploy
 
 Each Lambda folder has its own package.json, build script, and deploy command.
+
+SkillSync is an agentic workforce operating system that balances employees across micro tasks and long term projects automatically. Employees can opt into work through an internal project market, and when tasks go unclaimed the platform can route them to the best fit employee.
