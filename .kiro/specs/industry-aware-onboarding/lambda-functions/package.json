@@ -1,0 +1,12 @@
+{
+  "name": "skillsync-onboarding-api",
+  "version": "1.0.0",
+  "description": "SkillSync onboarding API Lambda function",
+  "type": "module",
+  "main": "onboarding-api.mjs",
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.700.0",
+    "@aws-sdk/lib-dynamodb": "^3.700.0",
+    "aws-jwt-verify": "^4.0.1"
+  }
+}

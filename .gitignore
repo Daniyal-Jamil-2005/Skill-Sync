@@ -1,6 +1,4 @@
-.kiro/
-.vscode/
-node_modules/
+﻿node_modules/
 **/node_modules/
 dist/
 build/
@@ -10,7 +8,6 @@ coverage/
 .env
 .env.*
 *.local
-temp_extract/
 *debug*.md
 *debug*.js
 *test*.json
@@ -21,3 +18,7 @@ gsi-*.json
 lambda-*-policy.json
 skillsync-*-table.json
 temp-*.json
+temp_extract/
+.vscode/
+settings/mcp.json
+settings/mcp.local.json

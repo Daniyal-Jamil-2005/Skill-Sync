@@ -1,0 +1,11 @@
+{
+  "name": "skillsync-lambda-functions",
+  "version": "1.0.0",
+  "description": "Lambda functions for SkillSync authentication",
+  "type": "module",
+  "dependencies": {
+    "@aws-sdk/client-cognito-identity-provider": "^3.0.0",
+    "@aws-sdk/client-dynamodb": "^3.0.0",
+    "@aws-sdk/lib-dynamodb": "^3.0.0"
+  }
+}

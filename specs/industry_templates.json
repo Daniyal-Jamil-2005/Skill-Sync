@@ -1,0 +1,1972 @@
+[
+  {
+    "industry_id": { "S": "technology" },
+    "industry_name": { "S": "Technology & Software" },
+    "department_groups": {
+      "L": [
+        {
+          "M": {
+            "group_name": { "S": "Engineering" },
+            "departments": {
+              "L": [
+                { "M": { "name": { "S": "Frontend Engineering" }, "skill_categories": { "L": [{ "S": "Technical" }] } } },
+                { "M": { "name": { "S": "Backend Engineering" }, "skill_categories": { "L": [{ "S": "Technical" }] } } },
+                { "M": { "name": { "S": "Full Stack Engineering" }, "skill_categories": { "L": [{ "S": "Technical" }] } } },
+                { "M": { "name": { "S": "DevOps & Infrastructure" }, "skill_categories": { "L": [{ "S": "DevOps & Cloud" }] } } },
+                { "M": { "name": { "S": "QA & Testing" }, "skill_categories": { "L": [{ "S": "Technical" }] } } },
+                { "M": { "name": { "S": "Data Engineering" }, "skill_categories": { "L": [{ "S": "Data & Analytics" }] } } },
+                { "M": { "name": { "S": "Machine Learning & AI" }, "skill_categories": { "L": [{ "S": "Data & Analytics" }, { "S": "Technical" }] } } },
+                { "M": { "name": { "S": "Security & Compliance" }, "skill_categories": { "L": [{ "S": "Security" }] } } },
+                { "M": { "name": { "S": "Mobile Development" }, "skill_categories": { "L": [{ "S": "Technical" }] } } },
+                { "M": { "name": { "S": "Platform Engineering" }, "skill_categories": { "L": [{ "S": "DevOps & Cloud" }] } } }
+              ]
+            }
+          }
+        },
+        {
+          "M": {
+            "group_name": { "S": "Product" },
+            "departments": {
+              "L": [
+                { "M": { "name": { "S": "Product Management" }, "skill_categories": { "L": [{ "S": "Business & Management" }] } } },
+                { "M": { "name": { "S": "Product Design" }, "skill_categories": { "L": [{ "S": "Design & Creative" }] } } },
+                { "M": { "name": { "S": "UX Research" }, "skill_categories": { "L": [{ "S": "Design & Creative" }] } } },
+                { "M": { "name": { "S": "Technical Program Management" }, "skill_categories": { "L": [{ "S": "Business & Management" }] } } }
+              ]
+            }
+          }
+        },
+        {
+          "M": {
+            "group_name": { "S": "Business" },
+            "departments": {
+              "L": [
+                { "M": { "name": { "S": "HR & People" }, "skill_categories": { "L": [{ "S": "HR & Staffing" }] } } },
+                { "M": { "name": { "S": "Finance & Accounting" }, "skill_categories": { "L": [{ "S": "Finance & Accounting" }] } } },
+                { "M": { "name": { "S": "Marketing" }, "skill_categories": { "L": [{ "S": "Marketing & Sales" }] } } },
+                { "M": { "name": { "S": "Legal & Compliance" }, "skill_categories": { "L": [{ "S": "Legal & Governance" }] } } },
+                { "M": { "name": { "S": "Sales & Partnerships" }, "skill_categories": { "L": [{ "S": "Business & Management" }] } } },
+                { "M": { "name": { "S": "Customer Success" }, "skill_categories": { "L": [{ "S": "Business & Management" }] } } },
+                { "M": { "name": { "S": "Operations" }, "skill_categories": { "L": [{ "S": "Business & Management" }] } } }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "skill_categories": {
+      "L": [
+        {
+          "M": {
+            "category_name": { "S": "Technical" },
+            "skills": { "L": [
+              { "S": "React" }, { "S": "Vue.js" }, { "S": "Angular" }, { "S": "Next.js" },
+              { "S": "TypeScript" }, { "S": "JavaScript" }, { "S": "Node.js" }, { "S": "Python" },
+              { "S": "Java" }, { "S": "Go" }, { "S": "Rust" }, { "S": "C++" }, { "S": "PHP" },
+              { "S": "Ruby" }, { "S": "REST APIs" }, { "S": "GraphQL" }, { "S": "PostgreSQL" },
+              { "S": "MySQL" }, { "S": "MongoDB" }, { "S": "Redis" }, { "S": "Swift" },
+              { "S": "Kotlin" }, { "S": "Flutter" }, { "S": "React Native" },
+              { "S": "Unit Testing" }, { "S": "Selenium" }, { "S": "Jest" }, { "S": "Cypress" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "DevOps & Cloud" },
+            "skills": { "L": [
+              { "S": "AWS" }, { "S": "Azure" }, { "S": "Google Cloud" }, { "S": "Docker" },
+              { "S": "Kubernetes" }, { "S": "Terraform" }, { "S": "CI/CD Pipelines" },
+              { "S": "Jenkins" }, { "S": "GitHub Actions" }, { "S": "Linux" },
+              { "S": "Nginx" }, { "S": "Site Reliability Engineering" },
+              { "S": "Monitoring & Alerting" }, { "S": "Ansible" }, { "S": "Helm" },
+              { "S": "Infrastructure as Code" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Data & Analytics" },
+            "skills": { "L": [
+              { "S": "SQL" }, { "S": "Python" }, { "S": "R" }, { "S": "Tableau" },
+              { "S": "Power BI" }, { "S": "Looker" }, { "S": "Apache Spark" },
+              { "S": "dbt" }, { "S": "Airflow" }, { "S": "BigQuery" },
+              { "S": "Snowflake" }, { "S": "Machine Learning" }, { "S": "TensorFlow" },
+              { "S": "PyTorch" }, { "S": "Pandas" }, { "S": "NumPy" },
+              { "S": "Data Warehousing" }, { "S": "ETL Pipelines" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Design & Creative" },
+            "skills": { "L": [
+              { "S": "Figma" }, { "S": "Adobe XD" }, { "S": "Sketch" },
+              { "S": "UI Design" }, { "S": "UX Research" }, { "S": "Prototyping" },
+              { "S": "Brand Design" }, { "S": "Motion Graphics" }, { "S": "User Testing" },
+              { "S": "Accessibility Design" }, { "S": "Design Systems" }, { "S": "Wireframing" },
+              { "S": "Illustrator" }, { "S": "Photoshop" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Security" },
+            "skills": { "L": [
+              { "S": "Penetration Testing" }, { "S": "SIEM Tools" },
+              { "S": "Vulnerability Assessment" }, { "S": "Network Security" },
+              { "S": "OWASP" }, { "S": "ISO 27001" }, { "S": "SOC 2" },
+              { "S": "Identity & Access Management" }, { "S": "Cloud Security" },
+              { "S": "Incident Response" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Business & Management" },
+            "skills": { "L": [
+              { "S": "Agile" }, { "S": "Scrum" }, { "S": "JIRA" }, { "S": "Confluence" },
+              { "S": "Product Roadmapping" }, { "S": "OKRs" },
+              { "S": "Stakeholder Management" }, { "S": "Strategic Planning" },
+              { "S": "Business Analysis" }, { "S": "Change Management" },
+              { "S": "Sprint Planning" }, { "S": "Backlog Grooming" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "HR & Staffing" },
+            "skills": { "L": [
+              { "S": "Recruitment & Talent Acquisition" }, { "S": "Onboarding" },
+              { "S": "Performance Management" }, { "S": "Employee Relations" },
+              { "S": "Compensation & Benefits" }, { "S": "HRIS Systems" },
+              { "S": "Training Design" }, { "S": "Workforce Planning" },
+              { "S": "Payroll Management" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Finance & Accounting" },
+            "skills": { "L": [
+              { "S": "Financial Modeling" }, { "S": "Excel" }, { "S": "QuickBooks" },
+              { "S": "SAP" }, { "S": "Budgeting & Forecasting" },
+              { "S": "Financial Reporting" }, { "S": "Accounts Payable" },
+              { "S": "Accounts Receivable" }, { "S": "Tax Compliance" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Marketing & Sales" },
+            "skills": { "L": [
+              { "S": "Google Ads" }, { "S": "Meta Ads" }, { "S": "SEO" },
+              { "S": "Email Marketing" }, { "S": "HubSpot" }, { "S": "Salesforce" },
+              { "S": "Copywriting" }, { "S": "Social Media Strategy" },
+              { "S": "Content Marketing" }, { "S": "A/B Testing" },
+              { "S": "Market Research" }, { "S": "Lead Generation" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Legal & Governance" },
+            "skills": { "L": [
+              { "S": "Contract Drafting" }, { "S": "Legal Research" },
+              { "S": "Corporate Law" }, { "S": "Employment Law" },
+              { "S": "IP Law" }, { "S": "Compliance Monitoring" },
+              { "S": "Regulatory Filing" }, { "S": "Due Diligence" }
+            ]}
+          }
+        }
+      ]
+    },
+    "default_task_types": { "L": [
+      { "S": "Feature Development" }, { "S": "Bug Fix" }, { "S": "Code Review" },
+      { "S": "Deployment" }, { "S": "Research Spike" }, { "S": "Security Audit" },
+      { "S": "Performance Optimisation" }, { "S": "Documentation" }
+    ]}
+  },
+
+  {
+    "industry_id": { "S": "healthcare" },
+    "industry_name": { "S": "Healthcare & Medical" },
+    "department_groups": {
+      "L": [
+        {
+          "M": {
+            "group_name": { "S": "Clinical" },
+            "departments": {
+              "L": [
+                { "M": { "name": { "S": "General Medicine" }, "skill_categories": { "L": [{ "S": "Clinical & Medical" }] } } },
+                { "M": { "name": { "S": "Nursing & Patient Care" }, "skill_categories": { "L": [{ "S": "Clinical & Medical" }] } } },
+                { "M": { "name": { "S": "Emergency Medicine" }, "skill_categories": { "L": [{ "S": "Clinical & Medical" }] } } },
+                { "M": { "name": { "S": "Surgery & Theatre" }, "skill_categories": { "L": [{ "S": "Clinical & Medical" }] } } },
+                { "M": { "name": { "S": "Radiology & Imaging" }, "skill_categories": { "L": [{ "S": "Clinical & Medical" }] } } },
+                { "M": { "name": { "S": "Pharmacy & Dispensing" }, "skill_categories": { "L": [{ "S": "Clinical & Medical" }] } } },
+                { "M": { "name": { "S": "Laboratory & Pathology" }, "skill_categories": { "L": [{ "S": "Clinical & Medical" }] } } },
+                { "M": { "name": { "S": "Physiotherapy & Rehabilitation" }, "skill_categories": { "L": [{ "S": "Clinical & Medical" }] } } },
+                { "M": { "name": { "S": "Mental Health & Psychiatry" }, "skill_categories": { "L": [{ "S": "Clinical & Medical" }] } } }
+              ]
+            }
+          }
+        },
+        {
+          "M": {
+            "group_name": { "S": "Administration" },
+            "departments": {
+              "L": [
+                { "M": { "name": { "S": "Patient Administration" }, "skill_categories": { "L": [{ "S": "Administration & Records" }] } } },
+                { "M": { "name": { "S": "Medical Billing & Coding" }, "skill_categories": { "L": [{ "S": "Administration & Records" }] } } },
+                { "M": { "name": { "S": "Health Records Management" }, "skill_categories": { "L": [{ "S": "Administration & Records" }] } } },
+                { "M": { "name": { "S": "Scheduling & Appointments" }, "skill_categories": { "L": [{ "S": "Administration & Records" }] } } }
+              ]
+            }
+          }
+        },
+        {
+          "M": {
+            "group_name": { "S": "Support" },
+            "departments": {
+              "L": [
+                { "M": { "name": { "S": "HR & Staffing" }, "skill_categories": { "L": [{ "S": "HR & Staffing" }] } } },
+                { "M": { "name": { "S": "Compliance & Regulatory" }, "skill_categories": { "L": [{ "S": "Compliance & Regulatory" }] } } },
+                { "M": { "name": { "S": "IT & Health Systems" }, "skill_categories": { "L": [{ "S": "IT & Health Systems" }] } } },
+                { "M": { "name": { "S": "Facilities & Maintenance" }, "skill_categories": { "L": [{ "S": "Health & Safety" }] } } }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "skill_categories": {
+      "L": [
+        {
+          "M": {
+            "category_name": { "S": "Clinical & Medical" },
+            "skills": { "L": [
+              { "S": "Patient Assessment & Triage" }, { "S": "Medication Administration" },
+              { "S": "Wound Care & Dressing" }, { "S": "IV Cannulation" },
+              { "S": "Blood Sampling" }, { "S": "ECG Interpretation" },
+              { "S": "Vital Signs Monitoring" }, { "S": "Medical Documentation" },
+              { "S": "Infection Control" }, { "S": "Patient Education" },
+              { "S": "Emergency Response & BLS" }, { "S": "Advanced Life Support" },
+              { "S": "Surgical Assistance" }, { "S": "Clinical Procedures" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Administration & Records" },
+            "skills": { "L": [
+              { "S": "Medical Coding (ICD-10)" }, { "S": "Medical Billing" },
+              { "S": "Electronic Health Records" }, { "S": "Patient Scheduling" },
+              { "S": "Health Records Management" }, { "S": "Insurance Verification" },
+              { "S": "Prior Authorization" }, { "S": "Medical Transcription" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "IT & Health Systems" },
+            "skills": { "L": [
+              { "S": "EMR Systems" }, { "S": "Epic" }, { "S": "Cerner" },
+              { "S": "Meditech" }, { "S": "HL7 & FHIR Standards" },
+              { "S": "Telehealth Platforms" }, { "S": "Healthcare IT Support" },
+              { "S": "PACS Systems" }, { "S": "Health Data Analytics" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Compliance & Regulatory" },
+            "skills": { "L": [
+              { "S": "HIPAA Compliance" }, { "S": "CQC Standards" },
+              { "S": "Clinical Audit" }, { "S": "Risk Management" },
+              { "S": "Policy Writing" }, { "S": "Incident Reporting" },
+              { "S": "Safeguarding" }, { "S": "Data Protection" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "HR & Staffing" },
+            "skills": { "L": [
+              { "S": "Healthcare Recruitment" }, { "S": "Rota Management" },
+              { "S": "Staff Training & Development" }, { "S": "Performance Management" },
+              { "S": "Workforce Planning" }, { "S": "Occupational Health" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Health & Safety" },
+            "skills": { "L": [
+              { "S": "Risk Assessment" }, { "S": "Fire Safety & Evacuation" },
+              { "S": "Manual Handling" }, { "S": "First Aid" },
+              { "S": "PPE Management" }, { "S": "Accident & Incident Reporting" },
+              { "S": "COSHH Awareness" }
+            ]}
+          }
+        }
+      ]
+    },
+    "default_task_types": { "L": [
+      { "S": "Patient Intake" }, { "S": "Compliance Review" }, { "S": "Staff Scheduling" },
+      { "S": "Equipment Check" }, { "S": "Report Filing" }, { "S": "Training Session" }
+    ]}
+  },
+
+  {
+    "industry_id": { "S": "food_beverage" },
+    "industry_name": { "S": "Food & Beverage" },
+    "department_groups": {
+      "L": [
+        {
+          "M": {
+            "group_name": { "S": "Kitchen Operations" },
+            "departments": {
+              "L": [
+                { "M": { "name": { "S": "Head Chef & Sous Chef" }, "skill_categories": { "L": [{ "S": "Kitchen & Culinary" }] } } },
+                { "M": { "name": { "S": "Line Cooking & Grilling" }, "skill_categories": { "L": [{ "S": "Kitchen & Culinary" }] } } },
+                { "M": { "name": { "S": "Pastry & Baking" }, "skill_categories": { "L": [{ "S": "Kitchen & Culinary" }] } } },
+                { "M": { "name": { "S": "Cold Kitchen & Prep" }, "skill_categories": { "L": [{ "S": "Kitchen & Culinary" }] } } },
+                { "M": { "name": { "S": "Food Preparation & Mise en Place" }, "skill_categories": { "L": [{ "S": "Kitchen & Culinary" }] } } },
+                { "M": { "name": { "S": "Kitchen Porter & Dishwashing" }, "skill_categories": { "L": [{ "S": "Kitchen & Culinary" }, { "S": "Health & Safety" }] } } },
+                { "M": { "name": { "S": "Kitchen Hygiene & Cleaning" }, "skill_categories": { "L": [{ "S": "Health & Safety" }] } } },
+                { "M": { "name": { "S": "Dietary & Allergen Management" }, "skill_categories": { "L": [{ "S": "Kitchen & Culinary" }, { "S": "Health & Safety" }] } } }
+              ]
+            }
+          }
+        },
+        {
+          "M": {
+            "group_name": { "S": "Front of House" },
+            "departments": {
+              "L": [
+                { "M": { "name": { "S": "Waitstaff & Table Service" }, "skill_categories": { "L": [{ "S": "Front of House & Customer Service" }] } } },
+                { "M": { "name": { "S": "Hosting & Seating Management" }, "skill_categories": { "L": [{ "S": "Front of House & Customer Service" }] } } },
+                { "M": { "name": { "S": "Bartending & Cocktails" }, "skill_categories": { "L": [{ "S": "Front of House & Customer Service" }] } } },
+                { "M": { "name": { "S": "Barista & Coffee Service" }, "skill_categories": { "L": [{ "S": "Front of House & Customer Service" }] } } },
+                { "M": { "name": { "S": "Cashier & Till Operation" }, "skill_categories": { "L": [{ "S": "Front of House & Customer Service" }] } } },
+                { "M": { "name": { "S": "Customer Complaint Handling" }, "skill_categories": { "L": [{ "S": "Front of House & Customer Service" }] } } }
+              ]
+            }
+          }
+        },
+        {
+          "M": {
+            "group_name": { "S": "Management" },
+            "departments": {
+              "L": [
+                { "M": { "name": { "S": "Restaurant Manager" }, "skill_categories": { "L": [{ "S": "Business & Management" }] } } },
+                { "M": { "name": { "S": "General Manager" }, "skill_categories": { "L": [{ "S": "Business & Management" }] } } },
+                { "M": { "name": { "S": "Shift Supervisor" }, "skill_categories": { "L": [{ "S": "Business & Management" }] } } },
+                { "M": { "name": { "S": "Floor Manager" }, "skill_categories": { "L": [{ "S": "Business & Management" }] } } }
+              ]
+            }
+          }
+        },
+        {
+          "M": {
+            "group_name": { "S": "Support" },
+            "departments": {
+              "L": [
+                { "M": { "name": { "S": "Inventory & Stock Control" }, "skill_categories": { "L": [{ "S": "Operations & Logistics" }] } } },
+                { "M": { "name": { "S": "Procurement & Supplier Relations" }, "skill_categories": { "L": [{ "S": "Operations & Logistics" }] } } },
+                { "M": { "name": { "S": "Training & Development" }, "skill_categories": { "L": [{ "S": "Training & Development" }] } } },
+                { "M": { "name": { "S": "Health & Safety Compliance" }, "skill_categories": { "L": [{ "S": "Health & Safety" }] } } },
+                { "M": { "name": { "S": "Catering & Events Coordination" }, "skill_categories": { "L": [{ "S": "Kitchen & Culinary" }] } } },
+                { "M": { "name": { "S": "Finance & Payroll" }, "skill_categories": { "L": [{ "S": "Business & Management" }] } } }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "skill_categories": {
+      "L": [
+        {
+          "M": {
+            "category_name": { "S": "Kitchen & Culinary" },
+            "skills": { "L": [
+              { "S": "Food Preparation & Knife Skills" }, { "S": "Menu Planning & Development" },
+              { "S": "HACCP Compliance" }, { "S": "Food Hygiene & Safety (Level 2/3)" },
+              { "S": "Pastry & Baking Techniques" }, { "S": "Butchery & Portioning" },
+              { "S": "Allergen Awareness & Management" }, { "S": "Dietary Requirements" },
+              { "S": "Kitchen Equipment Operation" }, { "S": "Food Costing & Portion Control" },
+              { "S": "Cold Kitchen & Garde Manger" }, { "S": "Sauce & Stock Production" },
+              { "S": "Catering for Large Events" }, { "S": "Plating & Presentation" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Front of House & Customer Service" },
+            "skills": { "L": [
+              { "S": "Table Service & Fine Dining Etiquette" },
+              { "S": "POS Systems & Till Operation" }, { "S": "Upselling Techniques" },
+              { "S": "Complaint Handling & Resolution" }, { "S": "Customer Relations" },
+              { "S": "Reservation Management" }, { "S": "Wine & Beverage Knowledge" },
+              { "S": "Barista Skills & Coffee Art" }, { "S": "Cocktail Making & Bar Service" },
+              { "S": "Cash Handling & End of Day Reconciliation" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Operations & Logistics" },
+            "skills": { "L": [
+              { "S": "Stock Taking & Inventory Management" },
+              { "S": "Order Placement & Supplier Coordination" },
+              { "S": "Delivery Receiving & Quality Checks" },
+              { "S": "Waste Management & Reduction" }, { "S": "FIFO Stock Rotation" },
+              { "S": "Cold Chain Management" }, { "S": "Equipment Maintenance Checks" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Health & Safety" },
+            "skills": { "L": [
+              { "S": "Food Safety Management (HACCP)" }, { "S": "Fire Safety & Evacuation" },
+              { "S": "Manual Handling" }, { "S": "Allergen Control Procedures" },
+              { "S": "Cleaning & Sanitisation Schedules" }, { "S": "First Aid" },
+              { "S": "PPE Management" }, { "S": "Accident & Incident Reporting" },
+              { "S": "COSHH Awareness" }, { "S": "Temperature Monitoring & Logging" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Business & Management" },
+            "skills": { "L": [
+              { "S": "Shift Scheduling & Rota Management" }, { "S": "Staff Training & Induction" },
+              { "S": "Budget Management" }, { "S": "Food Cost & Gross Profit Analysis" },
+              { "S": "KPI Monitoring" }, { "S": "Supplier Negotiation" },
+              { "S": "Marketing & Social Media for F&B" }, { "S": "Event Planning & Catering Coordination" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Training & Development" },
+            "skills": { "L": [
+              { "S": "New Staff Induction" }, { "S": "On-the-Job Coaching" },
+              { "S": "Food Hygiene Training Delivery" }, { "S": "Customer Service Training" },
+              { "S": "Health & Safety Briefings" }, { "S": "Performance Feedback" }
+            ]}
+          }
+        }
+      ]
+    },
+    "default_task_types": { "L": [
+      { "S": "Shift Coverage" }, { "S": "Inventory Count" }, { "S": "Staff Training" },
+      { "S": "Equipment Maintenance" }, { "S": "Customer Complaint" },
+      { "S": "Menu Prep" }, { "S": "Catering Event" }
+    ]}
+  },
+
+  {
+    "industry_id": { "S": "retail" },
+    "industry_name": { "S": "Retail & E-commerce" },
+    "department_groups": {
+      "L": [
+        {
+          "M": {
+            "group_name": { "S": "Store Operations" },
+            "departments": {
+              "L": [
+                { "M": { "name": { "S": "Sales Floor & Customer Assistance" }, "skill_categories": { "L": [{ "S": "Sales & Customer Service" }] } } },
+                { "M": { "name": { "S": "Cashier & Checkout Operations" }, "skill_categories": { "L": [{ "S": "Sales & Customer Service" }] } } },
+                { "M": { "name": { "S": "Customer Service Desk" }, "skill_categories": { "L": [{ "S": "Sales & Customer Service" }] } } },
+                { "M": { "name": { "S": "Visual Merchandising & Display" }, "skill_categories": { "L": [{ "S": "Visual & Marketing" }] } } },
+                { "M": { "name": { "S": "Loss Prevention & Security" }, "skill_categories": { "L": [{ "S": "Operations & Logistics" }] } } },
+                { "M": { "name": { "S": "Click & Collect Operations" }, "skill_categories": { "L": [{ "S": "Operations & Logistics" }, { "S": "Sales & Customer Service" }] } } }
+              ]
+            }
+          }
+        },
+        {
+          "M": {
+            "group_name": { "S": "Inventory & Warehouse" },
+            "departments": {
+              "L": [
+                { "M": { "name": { "S": "Stock Room Management" }, "skill_categories": { "L": [{ "S": "Inventory & Logistics" }] } } },
+                { "M": { "name": { "S": "Receiving & Goods In" }, "skill_categories": { "L": [{ "S": "Inventory & Logistics" }] } } },
+                { "M": { "name": { "S": "Stock Replenishment" }, "skill_categories": { "L": [{ "S": "Inventory & Logistics" }] } } },
+                { "M": { "name": { "S": "Warehouse Picking & Packing" }, "skill_categories": { "L": [{ "S": "Inventory & Logistics" }] } } },
+                { "M": { "name": { "S": "Returns & Refunds Processing" }, "skill_categories": { "L": [{ "S": "Inventory & Logistics" }, { "S": "Sales & Customer Service" }] } } },
+                { "M": { "name": { "S": "Inventory Counting & Audits" }, "skill_categories": { "L": [{ "S": "Inventory & Logistics" }] } } }
+              ]
+            }
+          }
+        },
+        {
+          "M": {
+            "group_name": { "S": "Management" },
+            "departments": {
+              "L": [
+                { "M": { "name": { "S": "Store Manager" }, "skill_categories": { "L": [{ "S": "Business & Management" }] } } },
+                { "M": { "name": { "S": "Department Manager" }, "skill_categories": { "L": [{ "S": "Business & Management" }] } } },
+                { "M": { "name": { "S": "Shift Supervisor" }, "skill_categories": { "L": [{ "S": "Business & Management" }] } } },
+                { "M": { "name": { "S": "Regional Operations" }, "skill_categories": { "L": [{ "S": "Business & Management" }] } } }
+              ]
+            }
+          }
+        },
+        {
+          "M": {
+            "group_name": { "S": "Support" },
+            "departments": {
+              "L": [
+                { "M": { "name": { "S": "HR & Recruitment" }, "skill_categories": { "L": [{ "S": "HR & Staffing" }] } } },
+                { "M": { "name": { "S": "Finance & Reporting" }, "skill_categories": { "L": [{ "S": "Finance & Accounting" }] } } },
+                { "M": { "name": { "S": "Marketing & Promotions" }, "skill_categories": { "L": [{ "S": "Visual & Marketing" }] } } },
+                { "M": { "name": { "S": "E-commerce & Digital Operations" }, "skill_categories": { "L": [{ "S": "IT & E-commerce" }] } } }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "skill_categories": {
+      "L": [
+        {
+          "M": {
+            "category_name": { "S": "Sales & Customer Service" },
+            "skills": { "L": [
+              { "S": "Customer Service & Assistance" }, { "S": "Complaint Handling" },
+              { "S": "Upselling & Cross-selling" }, { "S": "Product Knowledge" },
+              { "S": "POS Systems & Till Operation" }, { "S": "Cash Handling" },
+              { "S": "Loyalty Programme Management" }, { "S": "Returns & Refunds Processing" },
+              { "S": "Queue Management" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Inventory & Logistics" },
+            "skills": { "L": [
+              { "S": "Stock Management & FIFO" }, { "S": "Stockroom Organisation" },
+              { "S": "Goods Receiving & Checking" }, { "S": "Inventory Counting" },
+              { "S": "Barcode Scanning & RFID" }, { "S": "Order Picking & Packing" },
+              { "S": "Dispatch & Courier Coordination" }, { "S": "Shrinkage Reduction" },
+              { "S": "Planogram Compliance" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Visual & Marketing" },
+            "skills": { "L": [
+              { "S": "Visual Merchandising" }, { "S": "Window Display Design" },
+              { "S": "Promotional Setup & Signage" }, { "S": "Brand Standards Compliance" },
+              { "S": "Product Photography" }, { "S": "Social Media Content Creation" },
+              { "S": "Email Marketing" }, { "S": "Promotional Campaign Planning" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Operations & Logistics" },
+            "skills": { "L": [
+              { "S": "Loss Prevention Strategy" }, { "S": "Security Monitoring" },
+              { "S": "Store Standards & Compliance" }, { "S": "Incident Reporting" },
+              { "S": "CCTV Operation" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Business & Management" },
+            "skills": { "L": [
+              { "S": "Rota & Scheduling" }, { "S": "Staff Training & Induction" },
+              { "S": "Performance Management" }, { "S": "Budget Monitoring" },
+              { "S": "KPI Tracking & Analysis" }, { "S": "Recruitment & Onboarding" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "IT & E-commerce" },
+            "skills": { "L": [
+              { "S": "E-commerce Platform Management (Shopify, Magento)" },
+              { "S": "Order Management Systems" }, { "S": "CRM Tools" },
+              { "S": "Digital Marketing & SEO" }, { "S": "Analytics & Reporting" },
+              { "S": "IT Support & POS Maintenance" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Finance & Accounting" },
+            "skills": { "L": [
+              { "S": "Daily Sales Reporting" }, { "S": "Cash Reconciliation" },
+              { "S": "Budget Monitoring" }, { "S": "Shrinkage Reporting" },
+              { "S": "Payroll Administration" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "HR & Staffing" },
+            "skills": { "L": [
+              { "S": "Recruitment & Talent Sourcing" }, { "S": "Interview & Selection" },
+              { "S": "Onboarding & Induction" }, { "S": "Employee Relations" },
+              { "S": "Performance Reviews" }, { "S": "Training Coordination" }
+            ]}
+          }
+        }
+      ]
+    },
+    "default_task_types": { "L": [
+      { "S": "Stock Replenishment" }, { "S": "Floor Reset" }, { "S": "Customer Escalation" },
+      { "S": "End of Day Report" }, { "S": "Training Session" }, { "S": "Inventory Audit" }
+    ]}
+  },
+
+  {
+    "industry_id": { "S": "finance" },
+    "industry_name": { "S": "Finance & Banking" },
+    "department_groups": {
+      "L": [
+        {
+          "M": {
+            "group_name": { "S": "Core Banking" },
+            "departments": {
+              "L": [
+                { "M": { "name": { "S": "Retail Banking & Branch Operations" }, "skill_categories": { "L": [{ "S": "Finance & Accounting" }] } } },
+                { "M": { "name": { "S": "Corporate & Business Banking" }, "skill_categories": { "L": [{ "S": "Finance & Accounting" }] } } },
+                { "M": { "name": { "S": "Investment Banking" }, "skill_categories": { "L": [{ "S": "Finance & Accounting" }] } } },
+                { "M": { "name": { "S": "Wealth Management & Private Banking" }, "skill_categories": { "L": [{ "S": "Finance & Accounting" }] } } },
+                { "M": { "name": { "S": "Mortgage & Lending" }, "skill_categories": { "L": [{ "S": "Finance & Accounting" }] } } }
+              ]
+            }
+          }
+        },
+        {
+          "M": {
+            "group_name": { "S": "Risk & Compliance" },
+            "departments": {
+              "L": [
+                { "M": { "name": { "S": "Risk Management" }, "skill_categories": { "L": [{ "S": "Risk & Compliance" }] } } },
+                { "M": { "name": { "S": "Regulatory Compliance" }, "skill_categories": { "L": [{ "S": "Risk & Compliance" }] } } },
+                { "M": { "name": { "S": "Anti-Money Laundering (AML)" }, "skill_categories": { "L": [{ "S": "Risk & Compliance" }] } } },
+                { "M": { "name": { "S": "Internal Audit" }, "skill_categories": { "L": [{ "S": "Risk & Compliance" }] } } },
+                { "M": { "name": { "S": "Legal & Governance" }, "skill_categories": { "L": [{ "S": "Legal & Governance" }] } } }
+              ]
+            }
+          }
+        },
+        {
+          "M": {
+            "group_name": { "S": "Operations" },
+            "departments": {
+              "L": [
+                { "M": { "name": { "S": "Payments & Settlements" }, "skill_categories": { "L": [{ "S": "Finance & Accounting" }] } } },
+                { "M": { "name": { "S": "Data & Analytics" }, "skill_categories": { "L": [{ "S": "Data & Analytics" }] } } },
+                { "M": { "name": { "S": "IT & Cybersecurity" }, "skill_categories": { "L": [{ "S": "IT & Cybersecurity" }] } } }
+              ]
+            }
+          }
+        },
+        {
+          "M": {
+            "group_name": { "S": "Support" },
+            "departments": {
+              "L": [
+                { "M": { "name": { "S": "HR & Talent Management" }, "skill_categories": { "L": [{ "S": "HR & Staffing" }] } } },
+                { "M": { "name": { "S": "Finance & Accounting" }, "skill_categories": { "L": [{ "S": "Finance & Accounting" }] } } },
+                { "M": { "name": { "S": "Marketing & Communications" }, "skill_categories": { "L": [{ "S": "Business & Management" }] } } }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "skill_categories": {
+      "L": [
+        {
+          "M": {
+            "category_name": { "S": "Finance & Accounting" },
+            "skills": { "L": [
+              { "S": "Financial Modeling & Valuation" }, { "S": "Excel & VBA" },
+              { "S": "Financial Reporting & Analysis" }, { "S": "Budgeting & Forecasting" },
+              { "S": "Accounts Payable & Receivable" }, { "S": "Tax Compliance & Planning" },
+              { "S": "Management Accounting" }, { "S": "Bloomberg Terminal" },
+              { "S": "SAP" }, { "S": "Oracle Financials" }, { "S": "IFRS & GAAP Standards" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Risk & Compliance" },
+            "skills": { "L": [
+              { "S": "Credit Risk Assessment" }, { "S": "Market Risk Analysis" },
+              { "S": "Operational Risk Management" }, { "S": "Regulatory Reporting (Basel III)" },
+              { "S": "AML & CTF Procedures" }, { "S": "KYC & Due Diligence" },
+              { "S": "GDPR & Data Privacy" }, { "S": "FCA Regulations" },
+              { "S": "Internal Audit & Controls Testing" }, { "S": "Stress Testing & Scenario Analysis" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Data & Analytics" },
+            "skills": { "L": [
+              { "S": "SQL" }, { "S": "Python" }, { "S": "R" },
+              { "S": "Tableau" }, { "S": "Power BI" }, { "S": "Risk Modeling" },
+              { "S": "Quantitative Analysis" }, { "S": "Data Governance" },
+              { "S": "Financial Data Warehousing" }, { "S": "Regulatory Reporting Automation" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "IT & Cybersecurity" },
+            "skills": { "L": [
+              { "S": "Core Banking Systems" }, { "S": "Payment Systems (SWIFT, SEPA)" },
+              { "S": "Cybersecurity Frameworks" }, { "S": "Identity & Access Management" },
+              { "S": "IT Audit" }, { "S": "Cloud Banking Platforms" },
+              { "S": "API Banking" }, { "S": "Digital Transformation" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Legal & Governance" },
+            "skills": { "L": [
+              { "S": "Contract Drafting & Review" }, { "S": "Corporate Law" },
+              { "S": "Employment Law" }, { "S": "Regulatory Filing" },
+              { "S": "Compliance Monitoring" }, { "S": "Legal Research" },
+              { "S": "Board Governance & Secretariat" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Business & Management" },
+            "skills": { "L": [
+              { "S": "Stakeholder Management" }, { "S": "Strategic Planning" },
+              { "S": "Project Management" }, { "S": "Change Management" },
+              { "S": "Client Relationship Management" }, { "S": "Negotiation" },
+              { "S": "Leadership & Team Development" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "HR & Staffing" },
+            "skills": { "L": [
+              { "S": "Recruitment & Talent Acquisition" }, { "S": "Onboarding" },
+              { "S": "Performance Management" }, { "S": "Workforce Planning" },
+              { "S": "Compensation & Benefits" }, { "S": "Employee Relations" }
+            ]}
+          }
+        }
+      ]
+    },
+    "default_task_types": { "L": [
+      { "S": "Compliance Review" }, { "S": "Risk Report" }, { "S": "Client Onboarding" },
+      { "S": "Audit Preparation" }, { "S": "Data Reconciliation" }, { "S": "Regulatory Filing" }
+    ]}
+  },
+
+  {
+    "industry_id": { "S": "construction" },
+    "industry_name": { "S": "Construction & Engineering" },
+    "department_groups": {
+      "L": [
+        {
+          "M": {
+            "group_name": { "S": "Site Operations" },
+            "departments": {
+              "L": [
+                { "M": { "name": { "S": "Site Management & Supervision" }, "skill_categories": { "L": [{ "S": "Project Management" }, { "S": "Health & Safety" }] } } },
+                { "M": { "name": { "S": "Civil & Structural Works" }, "skill_categories": { "L": [{ "S": "Engineering & Technical" }] } } },
+                { "M": { "name": { "S": "Electrical Installation & Maintenance" }, "skill_categories": { "L": [{ "S": "Engineering & Technical" }] } } },
+                { "M": { "name": { "S": "Plumbing & Mechanical Services" }, "skill_categories": { "L": [{ "S": "Engineering & Technical" }] } } },
+                { "M": { "name": { "S": "HVAC & Building Services" }, "skill_categories": { "L": [{ "S": "Engineering & Technical" }] } } },
+                { "M": { "name": { "S": "Carpentry & Joinery" }, "skill_categories": { "L": [{ "S": "Engineering & Technical" }] } } }
+              ]
+            }
+          }
+        },
+        {
+          "M": {
+            "group_name": { "S": "Design & Planning" },
+            "departments": {
+              "L": [
+                { "M": { "name": { "S": "Architecture & Architectural Design" }, "skill_categories": { "L": [{ "S": "Design & Architecture" }] } } },
+                { "M": { "name": { "S": "Structural Engineering" }, "skill_categories": { "L": [{ "S": "Engineering & Technical" }] } } },
+                { "M": { "name": { "S": "Quantity Surveying & Estimation" }, "skill_categories": { "L": [{ "S": "Procurement & Contracts" }] } } },
+                { "M": { "name": { "S": "Building Information Modelling (BIM)" }, "skill_categories": { "L": [{ "S": "IT & BIM" }] } } }
+              ]
+            }
+          }
+        },
+        {
+          "M": {
+            "group_name": { "S": "Project Management" },
+            "departments": {
+              "L": [
+                { "M": { "name": { "S": "Project Planning & Scheduling" }, "skill_categories": { "L": [{ "S": "Project Management" }] } } },
+                { "M": { "name": { "S": "Cost Control & Value Engineering" }, "skill_categories": { "L": [{ "S": "Project Management" }] } } },
+                { "M": { "name": { "S": "Health & Safety Management" }, "skill_categories": { "L": [{ "S": "Health & Safety" }] } } },
+                { "M": { "name": { "S": "Contract Management & Procurement" }, "skill_categories": { "L": [{ "S": "Procurement & Contracts" }] } } }
+              ]
+            }
+          }
+        },
+        {
+          "M": {
+            "group_name": { "S": "Support" },
+            "departments": {
+              "L": [
+                { "M": { "name": { "S": "HR & Administration" }, "skill_categories": { "L": [{ "S": "HR & Staffing" }] } } },
+                { "M": { "name": { "S": "Finance & Commercial" }, "skill_categories": { "L": [{ "S": "Finance & Accounting" }] } } },
+                { "M": { "name": { "S": "IT & Digital Construction" }, "skill_categories": { "L": [{ "S": "IT & BIM" }] } } }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "skill_categories": {
+      "L": [
+        {
+          "M": {
+            "category_name": { "S": "Engineering & Technical" },
+            "skills": { "L": [
+              { "S": "AutoCAD" }, { "S": "Revit" }, { "S": "Civil 3D" },
+              { "S": "Structural Analysis & Design" }, { "S": "Electrical Systems Design" },
+              { "S": "Plumbing & Drainage Design" }, { "S": "HVAC System Design" },
+              { "S": "Blueprint Reading & Interpretation" }, { "S": "Site Surveying" },
+              { "S": "Concrete & Steel Design" }, { "S": "Load Calculations" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Design & Architecture" },
+            "skills": { "L": [
+              { "S": "Architectural Design" }, { "S": "BIM Modelling (Revit, ArchiCAD)" },
+              { "S": "Interior Space Planning" }, { "S": "Sustainable Design" },
+              { "S": "Planning Permission Applications" }, { "S": "3D Rendering (SketchUp, Rhino)" },
+              { "S": "Building Regulations Compliance" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Health & Safety" },
+            "skills": { "L": [
+              { "S": "SMSTS & SSSTS Certification" }, { "S": "Risk Assessment & Method Statements (RAMS)" },
+              { "S": "CDM Regulations" }, { "S": "Working at Height" },
+              { "S": "Manual Handling" }, { "S": "First Aid & Emergency Response" },
+              { "S": "Fire Safety" }, { "S": "PPE Management" },
+              { "S": "Incident Investigation & Reporting" }, { "S": "Site Inductions & Toolbox Talks" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Project Management" },
+            "skills": { "L": [
+              { "S": "Programme Planning (MS Project, Primavera)" },
+              { "S": "Cost Management & Earned Value Analysis" },
+              { "S": "Procurement & Tendering" }, { "S": "Subcontractor Management" },
+              { "S": "NEC & JCT Contract Administration" },
+              { "S": "Risk & Change Management" }, { "S": "Site Progress Reporting" },
+              { "S": "Stakeholder & Client Management" }, { "S": "Commissioning" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Procurement & Contracts" },
+            "skills": { "L": [
+              { "S": "Bill of Quantities" }, { "S": "Cost Estimation" },
+              { "S": "Tender Preparation & Evaluation" }, { "S": "Supplier Negotiation" },
+              { "S": "Contract Administration" }, { "S": "Variations & Claims" },
+              { "S": "Material Scheduling" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "IT & BIM" },
+            "skills": { "L": [
+              { "S": "BIM Level 2 & 3" }, { "S": "Clash Detection (Navisworks)" },
+              { "S": "4D & 5D BIM" }, { "S": "Common Data Environment (CDE)" },
+              { "S": "Digital Twins" }, { "S": "Drone Survey & Mapping" },
+              { "S": "Construction Management Software (Procore, Aconex)" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Finance & Accounting" },
+            "skills": { "L": [
+              { "S": "Cost Accounting" }, { "S": "Budget Management" },
+              { "S": "Financial Reporting" }, { "S": "Accounts Payable" },
+              { "S": "Payroll Administration" }, { "S": "Procurement Finance" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "HR & Staffing" },
+            "skills": { "L": [
+              { "S": "Recruitment & Talent Acquisition" }, { "S": "Onboarding" },
+              { "S": "Performance Management" }, { "S": "Training Design" },
+              { "S": "Workforce Planning" }, { "S": "Employee Relations" }
+            ]}
+          }
+        }
+      ]
+    },
+    "default_task_types": { "L": [
+      { "S": "Site Inspection" }, { "S": "Safety Audit" }, { "S": "Material Procurement" },
+      { "S": "Progress Report" }, { "S": "Contractor Coordination" }, { "S": "Design Review" }
+    ]}
+  },
+
+  {
+    "industry_id": { "S": "education" },
+    "industry_name": { "S": "Education & Training" },
+    "department_groups": {
+      "L": [
+        {
+          "M": {
+            "group_name": { "S": "Teaching & Academics" },
+            "departments": {
+              "L": [
+                { "M": { "name": { "S": "Early Years & Foundation Stage" }, "skill_categories": { "L": [{ "S": "Teaching & Curriculum" }] } } },
+                { "M": { "name": { "S": "Primary School Teaching" }, "skill_categories": { "L": [{ "S": "Teaching & Curriculum" }] } } },
+                { "M": { "name": { "S": "Secondary School Teaching" }, "skill_categories": { "L": [{ "S": "Teaching & Curriculum" }] } } },
+                { "M": { "name": { "S": "Further Education & College Lecturing" }, "skill_categories": { "L": [{ "S": "Teaching & Curriculum" }] } } },
+                { "M": { "name": { "S": "Higher Education & University Lecturing" }, "skill_categories": { "L": [{ "S": "Teaching & Curriculum" }] } } },
+                { "M": { "name": { "S": "Special Educational Needs (SEN) Teaching" }, "skill_categories": { "L": [{ "S": "Teaching & Curriculum" }, { "S": "Student Support" }] } } },
+                { "M": { "name": { "S": "Sports & Physical Education" }, "skill_categories": { "L": [{ "S": "Teaching & Curriculum" }] } } },
+                { "M": { "name": { "S": "Arts, Music & Drama" }, "skill_categories": { "L": [{ "S": "Teaching & Curriculum" }] } } }
+              ]
+            }
+          }
+        },
+        {
+          "M": {
+            "group_name": { "S": "Administration" },
+            "departments": {
+              "L": [
+                { "M": { "name": { "S": "School & College Administration" }, "skill_categories": { "L": [{ "S": "Administration" }] } } },
+                { "M": { "name": { "S": "Student Services & Welfare" }, "skill_categories": { "L": [{ "S": "Student Support" }] } } },
+                { "M": { "name": { "S": "Admissions & Enrolment" }, "skill_categories": { "L": [{ "S": "Administration" }] } } },
+                { "M": { "name": { "S": "Finance & Budgeting" }, "skill_categories": { "L": [{ "S": "Finance & Accounting" }] } } }
+              ]
+            }
+          }
+        },
+        {
+          "M": {
+            "group_name": { "S": "Support" },
+            "departments": {
+              "L": [
+                { "M": { "name": { "S": "IT & Technology Support" }, "skill_categories": { "L": [{ "S": "IT & Learning Systems" }] } } },
+                { "M": { "name": { "S": "Counselling & Mental Health" }, "skill_categories": { "L": [{ "S": "Student Support" }] } } },
+                { "M": { "name": { "S": "Safeguarding & Child Protection" }, "skill_categories": { "L": [{ "S": "Compliance & Safeguarding" }] } } },
+                { "M": { "name": { "S": "Facilities & Site Management" }, "skill_categories": { "L": [{ "S": "Health & Safety" }] } } }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "skill_categories": {
+      "L": [
+        {
+          "M": {
+            "category_name": { "S": "Teaching & Curriculum" },
+            "skills": { "L": [
+              { "S": "Lesson Planning & Delivery" }, { "S": "Curriculum Design & Development" },
+              { "S": "Scheme of Work Writing" }, { "S": "Differentiated Instruction" },
+              { "S": "Assessment Design & Marking" }, { "S": "Behaviour Management" },
+              { "S": "Classroom Management" }, { "S": "Parent & Carer Communication" },
+              { "S": "SEN & Inclusion Strategies" }, { "S": "Phonics & Early Reading" },
+              { "S": "STEM Teaching" }, { "S": "Pastoral Care & Form Tutor Responsibilities" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Student Support" },
+            "skills": { "L": [
+              { "S": "SEND Support & Intervention" }, { "S": "Counselling & Wellbeing" },
+              { "S": "Mentoring & Tutoring" }, { "S": "Attendance Monitoring" },
+              { "S": "Safeguarding Procedures" }, { "S": "Mental Health First Aid" },
+              { "S": "Student Progress Tracking" }, { "S": "English Language Support (EAL)" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Administration" },
+            "skills": { "L": [
+              { "S": "Student Information Systems (SIMS, Arbor)" },
+              { "S": "Examination Administration (JCQ Compliance)" },
+              { "S": "Data Entry & Reporting" }, { "S": "Admissions Processing" },
+              { "S": "Policy Writing" }, { "S": "Budget Management & Financial Reporting" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "IT & Learning Systems" },
+            "skills": { "L": [
+              { "S": "Learning Management Systems (Moodle, Canvas, Blackboard)" },
+              { "S": "Google Classroom" }, { "S": "Microsoft Teams for Education" },
+              { "S": "Interactive Whiteboard Technology" }, { "S": "E-learning Content Creation" },
+              { "S": "Data Analysis for School Improvement" }, { "S": "IT Support & Troubleshooting" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Compliance & Safeguarding" },
+            "skills": { "L": [
+              { "S": "Safeguarding & Child Protection (Level 3)" },
+              { "S": "GDPR in Education" }, { "S": "Prevent Duty" },
+              { "S": "Health & Safety in Schools" }, { "S": "First Aid in Schools" },
+              { "S": "Ofsted Preparation" }, { "S": "Equality & Diversity" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Finance & Accounting" },
+            "skills": { "L": [
+              { "S": "School Budget Management" }, { "S": "Financial Reporting" },
+              { "S": "Procurement & Purchasing" }, { "S": "Payroll Administration" },
+              { "S": "Grant & Funding Management" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Health & Safety" },
+            "skills": { "L": [
+              { "S": "Risk Assessment" }, { "S": "Fire Safety & Evacuation" },
+              { "S": "Manual Handling" }, { "S": "First Aid" },
+              { "S": "PPE Management" }, { "S": "Incident Reporting" }
+            ]}
+          }
+        }
+      ]
+    },
+    "default_task_types": { "L": [
+      { "S": "Lesson Planning" }, { "S": "Grade Submission" }, { "S": "Parent Meeting" },
+      { "S": "Equipment Request" }, { "S": "Event Coordination" }, { "S": "Safeguarding Review" }
+    ]}
+  },
+
+  {
+    "industry_id": { "S": "marketing" },
+    "industry_name": { "S": "Marketing & Creative Agency" },
+    "department_groups": {
+      "L": [
+        {
+          "M": {
+            "group_name": { "S": "Creative" },
+            "departments": {
+              "L": [
+                { "M": { "name": { "S": "Graphic Design & Visual Identity" }, "skill_categories": { "L": [{ "S": "Creative & Design" }] } } },
+                { "M": { "name": { "S": "Video Production & Editing" }, "skill_categories": { "L": [{ "S": "Creative & Design" }] } } },
+                { "M": { "name": { "S": "Copywriting & Content Writing" }, "skill_categories": { "L": [{ "S": "Content & Copywriting" }] } } },
+                { "M": { "name": { "S": "Photography & Art Direction" }, "skill_categories": { "L": [{ "S": "Creative & Design" }] } } },
+                { "M": { "name": { "S": "Animation & Motion Graphics" }, "skill_categories": { "L": [{ "S": "Creative & Design" }] } } }
+              ]
+            }
+          }
+        },
+        {
+          "M": {
+            "group_name": { "S": "Digital Marketing" },
+            "departments": {
+              "L": [
+                { "M": { "name": { "S": "SEO & Organic Search" }, "skill_categories": { "L": [{ "S": "Digital Marketing" }] } } },
+                { "M": { "name": { "S": "Paid Media & PPC (Google, Meta)" }, "skill_categories": { "L": [{ "S": "Digital Marketing" }] } } },
+                { "M": { "name": { "S": "Social Media Management" }, "skill_categories": { "L": [{ "S": "Digital Marketing" }] } } },
+                { "M": { "name": { "S": "Email Marketing & CRM" }, "skill_categories": { "L": [{ "S": "Digital Marketing" }] } } },
+                { "M": { "name": { "S": "Analytics & Performance Reporting" }, "skill_categories": { "L": [{ "S": "Strategy & Analytics" }] } } }
+              ]
+            }
+          }
+        },
+        {
+          "M": {
+            "group_name": { "S": "Strategy & Accounts" },
+            "departments": {
+              "L": [
+                { "M": { "name": { "S": "Brand Strategy & Positioning" }, "skill_categories": { "L": [{ "S": "Strategy & Analytics" }] } } },
+                { "M": { "name": { "S": "Client Services & Account Management" }, "skill_categories": { "L": [{ "S": "Business & Management" }] } } },
+                { "M": { "name": { "S": "Market Research & Consumer Insights" }, "skill_categories": { "L": [{ "S": "Strategy & Analytics" }] } } },
+                { "M": { "name": { "S": "Campaign Planning & Management" }, "skill_categories": { "L": [{ "S": "Strategy & Analytics" }] } } }
+              ]
+            }
+          }
+        },
+        {
+          "M": {
+            "group_name": { "S": "Operations" },
+            "departments": {
+              "L": [
+                { "M": { "name": { "S": "Project Management & Traffic" }, "skill_categories": { "L": [{ "S": "Project Management" }] } } },
+                { "M": { "name": { "S": "Finance & Client Billing" }, "skill_categories": { "L": [{ "S": "Finance & Accounting" }] } } },
+                { "M": { "name": { "S": "HR & Talent Acquisition" }, "skill_categories": { "L": [{ "S": "HR & Staffing" }] } } },
+                { "M": { "name": { "S": "Business Development & New Business" }, "skill_categories": { "L": [{ "S": "Business & Management" }] } } }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "skill_categories": {
+      "L": [
+        {
+          "M": {
+            "category_name": { "S": "Creative & Design" },
+            "skills": { "L": [
+              { "S": "Figma" }, { "S": "Adobe Illustrator" }, { "S": "Adobe Photoshop" },
+              { "S": "InDesign" }, { "S": "After Effects" }, { "S": "Premiere Pro" },
+              { "S": "Final Cut Pro" }, { "S": "Canva" }, { "S": "Sketch" },
+              { "S": "Brand Identity Design" }, { "S": "Typography & Layout" },
+              { "S": "Motion Graphics & Animation" }, { "S": "Video Editing & Production" },
+              { "S": "Photography & Retouching" }, { "S": "Packaging Design" },
+              { "S": "UI & Web Design" }, { "S": "Storyboarding" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Digital Marketing" },
+            "skills": { "L": [
+              { "S": "Google Ads (Search, Display, Shopping, YouTube)" },
+              { "S": "Meta Ads (Facebook & Instagram)" }, { "S": "TikTok Ads" },
+              { "S": "LinkedIn Ads" }, { "S": "SEO & Technical SEO" },
+              { "S": "Keyword Research" }, { "S": "Link Building" },
+              { "S": "Google Analytics 4" }, { "S": "Google Tag Manager" },
+              { "S": "HubSpot" }, { "S": "Mailchimp" }, { "S": "Klaviyo" },
+              { "S": "Social Media Strategy & Scheduling (Hootsuite, Buffer)" },
+              { "S": "A/B Testing & CRO" }, { "S": "Landing Page Optimisation" },
+              { "S": "Influencer Marketing" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Content & Copywriting" },
+            "skills": { "L": [
+              { "S": "Long-form Content & Blogging" }, { "S": "Social Media Copywriting" },
+              { "S": "Email Copywriting" }, { "S": "Ad Copywriting" },
+              { "S": "SEO Copywriting" }, { "S": "Script Writing" },
+              { "S": "Case Study & White Paper Writing" },
+              { "S": "Tone of Voice Development" }, { "S": "Proofreading & Editing" },
+              { "S": "Content Strategy & Calendar Management" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Strategy & Analytics" },
+            "skills": { "L": [
+              { "S": "Brand Strategy" }, { "S": "Consumer Research & Insight" },
+              { "S": "Competitive Analysis" }, { "S": "Campaign Planning & Measurement" },
+              { "S": "Media Planning" }, { "S": "PR Strategy" },
+              { "S": "Market Segmentation" }, { "S": "Customer Journey Mapping" },
+              { "S": "ROI & Performance Reporting" }, { "S": "Data Storytelling" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Project Management" },
+            "skills": { "L": [
+              { "S": "Agency Traffic Management" }, { "S": "Briefing & Scoping" },
+              { "S": "Budget Management" }, { "S": "Timeline & Deadline Management" },
+              { "S": "Client Presentation & Pitching" }, { "S": "Resource Planning" },
+              { "S": "Asana" }, { "S": "Monday.com" }, { "S": "Trello" }, { "S": "Notion" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Business & Management" },
+            "skills": { "L": [
+              { "S": "New Business Development" }, { "S": "Proposal Writing" },
+              { "S": "Client Relationship Management" }, { "S": "Account Growth Strategy" },
+              { "S": "Team Leadership" }, { "S": "Financial Reporting & Billing" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "HR & Staffing" },
+            "skills": { "L": [
+              { "S": "Recruitment & Talent Sourcing" }, { "S": "Interview & Selection" },
+              { "S": "Onboarding & Induction" }, { "S": "Performance Reviews" },
+              { "S": "Training Coordination" }, { "S": "Employee Relations" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Finance & Accounting" },
+            "skills": { "L": [
+              { "S": "Client Billing & Invoicing" }, { "S": "Budget Tracking" },
+              { "S": "Financial Reporting" }, { "S": "Accounts Payable" },
+              { "S": "Payroll Administration" }
+            ]}
+          }
+        }
+      ]
+    },
+    "default_task_types": { "L": [
+      { "S": "Campaign Brief" }, { "S": "Content Creation" }, { "S": "Performance Report" },
+      { "S": "Client Presentation" }, { "S": "A/B Test" }, { "S": "Brand Review" }
+    ]}
+  },
+
+  {
+    "industry_id": { "S": "logistics" },
+    "industry_name": { "S": "Logistics & Supply Chain" },
+    "department_groups": {
+      "L": [
+        {
+          "M": {
+            "group_name": { "S": "Warehouse Operations" },
+            "departments": {
+              "L": [
+                { "M": { "name": { "S": "Goods In & Receiving" }, "skill_categories": { "L": [{ "S": "Operations & Warehouse" }] } } },
+                { "M": { "name": { "S": "Picking & Packing" }, "skill_categories": { "L": [{ "S": "Operations & Warehouse" }] } } },
+                { "M": { "name": { "S": "Dispatch & Shipping" }, "skill_categories": { "L": [{ "S": "Operations & Warehouse" }] } } },
+                { "M": { "name": { "S": "Returns & Reverse Logistics" }, "skill_categories": { "L": [{ "S": "Operations & Warehouse" }] } } },
+                { "M": { "name": { "S": "Inventory Control & Counting" }, "skill_categories": { "L": [{ "S": "Operations & Warehouse" }] } } },
+                { "M": { "name": { "S": "Quality Control & Inspection" }, "skill_categories": { "L": [{ "S": "Operations & Warehouse" }] } } }
+              ]
+            }
+          }
+        },
+        {
+          "M": {
+            "group_name": { "S": "Transport & Delivery" },
+            "departments": {
+              "L": [
+                { "M": { "name": { "S": "HGV & Truck Driving" }, "skill_categories": { "L": [{ "S": "Transport & Delivery" }] } } },
+                { "M": { "name": { "S": "Van & Last Mile Delivery" }, "skill_categories": { "L": [{ "S": "Transport & Delivery" }] } } },
+                { "M": { "name": { "S": "Fleet Management & Maintenance" }, "skill_categories": { "L": [{ "S": "Transport & Delivery" }] } } },
+                { "M": { "name": { "S": "Route Planning & Dispatch" }, "skill_categories": { "L": [{ "S": "Transport & Delivery" }] } } }
+              ]
+            }
+          }
+        },
+        {
+          "M": {
+            "group_name": { "S": "Planning & Procurement" },
+            "departments": {
+              "L": [
+                { "M": { "name": { "S": "Supply Chain Planning & Forecasting" }, "skill_categories": { "L": [{ "S": "Planning & Procurement" }] } } },
+                { "M": { "name": { "S": "Procurement & Sourcing" }, "skill_categories": { "L": [{ "S": "Planning & Procurement" }] } } },
+                { "M": { "name": { "S": "Supplier Management & Relations" }, "skill_categories": { "L": [{ "S": "Planning & Procurement" }] } } },
+                { "M": { "name": { "S": "Import & Export & Customs" }, "skill_categories": { "L": [{ "S": "Planning & Procurement" }] } } }
+              ]
+            }
+          }
+        },
+        {
+          "M": {
+            "group_name": { "S": "Support" },
+            "departments": {
+              "L": [
+                { "M": { "name": { "S": "IT & Warehouse Management Systems" }, "skill_categories": { "L": [{ "S": "IT & Systems" }] } } },
+                { "M": { "name": { "S": "HR & Training" }, "skill_categories": { "L": [{ "S": "HR & Staffing" }] } } },
+                { "M": { "name": { "S": "Finance & Cost Reporting" }, "skill_categories": { "L": [{ "S": "Finance & Accounting" }] } } },
+                { "M": { "name": { "S": "Health & Safety" }, "skill_categories": { "L": [{ "S": "Health & Safety" }] } } }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "skill_categories": {
+      "L": [
+        {
+          "M": {
+            "category_name": { "S": "Operations & Warehouse" },
+            "skills": { "L": [
+              { "S": "Forklift Operation (Counterbalance, Reach, VNA)" },
+              { "S": "Warehouse Management Systems (SAP WM, Manhattan)" },
+              { "S": "Pick & Pack Operations" }, { "S": "Goods Receiving & Put-away" },
+              { "S": "Inventory Management & Cycle Counting" },
+              { "S": "FIFO & FEFO Stock Rotation" }, { "S": "Pallet Building & Wrapping" },
+              { "S": "Dangerous Goods Handling (ADR)" }, { "S": "Cold Chain Management" },
+              { "S": "RF Scanning & Barcode Technology" }, { "S": "Returns Processing & Reverse Logistics" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Transport & Delivery" },
+            "skills": { "L": [
+              { "S": "HGV Class 1 & 2 Driving (CPC)" }, { "S": "Van Driving" },
+              { "S": "Route Planning & Optimisation" }, { "S": "Tachograph Compliance" },
+              { "S": "Vehicle Checks (DVSA Standards)" }, { "S": "Cargo Securing & Strapping" },
+              { "S": "International Road Transport (CMR)" }, { "S": "Last Mile Delivery" },
+              { "S": "Fleet Maintenance Coordination" }, { "S": "Transport Management Systems (TMS)" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Planning & Procurement" },
+            "skills": { "L": [
+              { "S": "Demand Forecasting & Planning" }, { "S": "S&OP Processes" },
+              { "S": "Procurement & Strategic Sourcing" }, { "S": "Supplier Evaluation & Negotiation" },
+              { "S": "Purchase Order Management" }, { "S": "Contract Management" },
+              { "S": "Import & Export Procedures" }, { "S": "Customs Clearance" },
+              { "S": "Incoterms Knowledge" }, { "S": "Freight Forwarding" },
+              { "S": "Inventory Optimisation" }, { "S": "MRP & ERP Systems (SAP, Oracle)" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "IT & Systems" },
+            "skills": { "L": [
+              { "S": "Warehouse Management Systems" }, { "S": "Transport Management Systems" },
+              { "S": "ERP Systems (SAP, Oracle, Microsoft Dynamics)" },
+              { "S": "EDI & System Integration" }, { "S": "Data Analysis & Reporting (Excel, Power BI)" },
+              { "S": "Supply Chain Visibility Tools" }, { "S": "Automation & Robotics Oversight" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Health & Safety" },
+            "skills": { "L": [
+              { "S": "Manual Handling" }, { "S": "Working at Height" },
+              { "S": "Forklift Safety" }, { "S": "COSHH" },
+              { "S": "Fire Safety & Evacuation" }, { "S": "First Aid" },
+              { "S": "Risk Assessment & Method Statements" }, { "S": "PPE Management" },
+              { "S": "Accident Investigation & Reporting" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Finance & Accounting" },
+            "skills": { "L": [
+              { "S": "Cost Reporting & Analysis" }, { "S": "Budget Management" },
+              { "S": "KPI Reporting" }, { "S": "Accounts Payable" },
+              { "S": "Payroll Administration" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "HR & Staffing" },
+            "skills": { "L": [
+              { "S": "Recruitment & Talent Acquisition" }, { "S": "Onboarding & Induction" },
+              { "S": "Performance Management" }, { "S": "Training Design & Delivery" },
+              { "S": "Workforce Planning" }, { "S": "Employee Relations" }
+            ]}
+          }
+        }
+      ]
+    },
+    "default_task_types": { "L": [
+      { "S": "Goods Receiving" }, { "S": "Dispatch Run" }, { "S": "Inventory Audit" },
+      { "S": "Route Planning" }, { "S": "Supplier Review" }, { "S": "Safety Inspection" }
+    ]}
+  },
+
+  {
+    "industry_id": { "S": "hospitality" },
+    "industry_name": { "S": "Hospitality & Tourism" },
+    "department_groups": {
+      "L": [
+        {
+          "M": {
+            "group_name": { "S": "Guest Services" },
+            "departments": {
+              "L": [
+                { "M": { "name": { "S": "Front Desk & Reception" }, "skill_categories": { "L": [{ "S": "Guest Services" }] } } },
+                { "M": { "name": { "S": "Concierge & Guest Relations" }, "skill_categories": { "L": [{ "S": "Guest Services" }] } } },
+                { "M": { "name": { "S": "Housekeeping & Room Attendants" }, "skill_categories": { "L": [{ "S": "Guest Services" }] } } },
+                { "M": { "name": { "S": "Laundry & Linen Services" }, "skill_categories": { "L": [{ "S": "Guest Services" }] } } },
+                { "M": { "name": { "S": "Porter & Luggage Services" }, "skill_categories": { "L": [{ "S": "Guest Services" }] } } },
+                { "M": { "name": { "S": "Spa & Wellness Services" }, "skill_categories": { "L": [{ "S": "Guest Services" }] } } }
+              ]
+            }
+          }
+        },
+        {
+          "M": {
+            "group_name": { "S": "Food & Beverage" },
+            "departments": {
+              "L": [
+                { "M": { "name": { "S": "Restaurant Service & Fine Dining" }, "skill_categories": { "L": [{ "S": "Food & Beverage Service" }] } } },
+                { "M": { "name": { "S": "Banqueting & Events Service" }, "skill_categories": { "L": [{ "S": "Food & Beverage Service" }] } } },
+                { "M": { "name": { "S": "Bar & Cocktail Service" }, "skill_categories": { "L": [{ "S": "Food & Beverage Service" }] } } },
+                { "M": { "name": { "S": "Kitchen & Culinary Operations" }, "skill_categories": { "L": [{ "S": "Food & Beverage Service" }] } } }
+              ]
+            }
+          }
+        },
+        {
+          "M": {
+            "group_name": { "S": "Management" },
+            "departments": {
+              "L": [
+                { "M": { "name": { "S": "Hotel General Management" }, "skill_categories": { "L": [{ "S": "Business & Management" }] } } },
+                { "M": { "name": { "S": "Revenue & Yield Management" }, "skill_categories": { "L": [{ "S": "Business & Management" }] } } },
+                { "M": { "name": { "S": "Events & Conference Management" }, "skill_categories": { "L": [{ "S": "Business & Management" }] } } },
+                { "M": { "name": { "S": "Guest Experience Management" }, "skill_categories": { "L": [{ "S": "Guest Services" }] } } }
+              ]
+            }
+          }
+        },
+        {
+          "M": {
+            "group_name": { "S": "Operations" },
+            "departments": {
+              "L": [
+                { "M": { "name": { "S": "Facilities & Building Maintenance" }, "skill_categories": { "L": [{ "S": "Operations & Facilities" }] } } },
+                { "M": { "name": { "S": "Security & Loss Prevention" }, "skill_categories": { "L": [{ "S": "Operations & Facilities" }] } } },
+                { "M": { "name": { "S": "HR & Staff Management" }, "skill_categories": { "L": [{ "S": "HR & Staffing" }] } } },
+                { "M": { "name": { "S": "Finance & Accounting" }, "skill_categories": { "L": [{ "S": "Finance & Accounting" }] } } },
+                { "M": { "name": { "S": "Sales & Marketing" }, "skill_categories": { "L": [{ "S": "Business & Management" }] } } },
+                { "M": { "name": { "S": "Reservations & Distribution" }, "skill_categories": { "L": [{ "S": "Guest Services" }] } } }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "skill_categories": {
+      "L": [
+        {
+          "M": {
+            "category_name": { "S": "Guest Services" },
+            "skills": { "L": [
+              { "S": "Front Desk Check-in & Check-out" }, { "S": "PMS Systems (Opera, Protel, Fidelio)" },
+              { "S": "Guest Complaint Handling & Service Recovery" },
+              { "S": "Concierge & Local Knowledge" }, { "S": "VIP Guest Handling" },
+              { "S": "Housekeeping Standards & Room Inspection" },
+              { "S": "Laundry & Linen Management" }, { "S": "Spa & Wellness Services" },
+              { "S": "Revenue Management & Upselling" },
+              { "S": "OTA & Booking Platform Management" },
+              { "S": "Yield Management (Opera Cloud, RMS, IDeaS)" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Food & Beverage Service" },
+            "skills": { "L": [
+              { "S": "Table Service & Silver Service" }, { "S": "Fine Dining Etiquette" },
+              { "S": "Wine Knowledge & Sommelier Skills" }, { "S": "Cocktail Mixing & Bar Service" },
+              { "S": "Barista Skills & Coffee Art" }, { "S": "Banqueting Setup & Service" },
+              { "S": "Room Service Delivery" }, { "S": "Allergen Awareness" },
+              { "S": "F&B Cost Control" }, { "S": "EPOS Systems" },
+              { "S": "Cash Handling & Float Management" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Operations & Facilities" },
+            "skills": { "L": [
+              { "S": "Property Management Systems" }, { "S": "Facilities & Preventative Maintenance" },
+              { "S": "Health & Safety (COSHH, Fire Safety, Manual Handling)" },
+              { "S": "Security & Loss Prevention" }, { "S": "Fleet & Transport Management" },
+              { "S": "Purchasing & Stock Management" }, { "S": "Energy Management" },
+              { "S": "Event Setup & AV Equipment" }, { "S": "Conference & Meeting Room Management" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Business & Management" },
+            "skills": { "L": [
+              { "S": "Hotel Revenue Management" }, { "S": "Budgeting & P&L Management" },
+              { "S": "Staff Rota & Scheduling" }, { "S": "Performance Management" },
+              { "S": "Recruitment & Onboarding" }, { "S": "Brand Standards Compliance" },
+              { "S": "Guest Satisfaction Scores (NPS, TripAdvisor Management)" },
+              { "S": "Sales Strategy & Corporate Account Management" },
+              { "S": "Digital Marketing & Social Media for Hospitality" },
+              { "S": "Crisis Management & Contingency Planning" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "HR & Staffing" },
+            "skills": { "L": [
+              { "S": "Recruitment & Talent Acquisition" }, { "S": "Onboarding & Induction" },
+              { "S": "Performance Management" }, { "S": "Training Design & Delivery" },
+              { "S": "Workforce Planning" }, { "S": "Employee Relations" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Finance & Accounting" },
+            "skills": { "L": [
+              { "S": "Hotel Financial Reporting" }, { "S": "Budget Management" },
+              { "S": "Accounts Payable & Receivable" }, { "S": "Payroll Administration" },
+              { "S": "Cost Control & Analysis" }
+            ]}
+          }
+        }
+      ]
+    },
+    "default_task_types": { "L": [
+      { "S": "Guest Check-in" }, { "S": "Room Inspection" }, { "S": "Event Setup" },
+      { "S": "Staff Scheduling" }, { "S": "Maintenance Request" }, { "S": "Revenue Report" }
+    ]}
+  },
+
+  {
+    "industry_id": { "S": "legal" },
+    "industry_name": { "S": "Legal & Professional Services" },
+    "department_groups": {
+      "L": [
+        {
+          "M": {
+            "group_name": { "S": "Legal Practice" },
+            "departments": {
+              "L": [
+                { "M": { "name": { "S": "Corporate & Commercial Law" }, "skill_categories": { "L": [{ "S": "Legal Practice" }] } } },
+                { "M": { "name": { "S": "Litigation & Dispute Resolution" }, "skill_categories": { "L": [{ "S": "Legal Practice" }] } } },
+                { "M": { "name": { "S": "Employment Law" }, "skill_categories": { "L": [{ "S": "Legal Practice" }] } } },
+                { "M": { "name": { "S": "Intellectual Property (IP) & Technology Law" }, "skill_categories": { "L": [{ "S": "Legal Practice" }] } } },
+                { "M": { "name": { "S": "Real Estate & Conveyancing" }, "skill_categories": { "L": [{ "S": "Legal Practice" }] } } },
+                { "M": { "name": { "S": "Family Law & Matrimonial" }, "skill_categories": { "L": [{ "S": "Legal Practice" }] } } },
+                { "M": { "name": { "S": "Criminal Law & Defence" }, "skill_categories": { "L": [{ "S": "Legal Practice" }] } } }
+              ]
+            }
+          }
+        },
+        {
+          "M": {
+            "group_name": { "S": "Professional Services" },
+            "departments": {
+              "L": [
+                { "M": { "name": { "S": "Management Consulting" }, "skill_categories": { "L": [{ "S": "Advisory & Consulting" }] } } },
+                { "M": { "name": { "S": "Financial Advisory & Restructuring" }, "skill_categories": { "L": [{ "S": "Advisory & Consulting" }] } } },
+                { "M": { "name": { "S": "Tax & Audit" }, "skill_categories": { "L": [{ "S": "Advisory & Consulting" }] } } },
+                { "M": { "name": { "S": "HR Consulting" }, "skill_categories": { "L": [{ "S": "Advisory & Consulting" }] } } }
+              ]
+            }
+          }
+        },
+        {
+          "M": {
+            "group_name": { "S": "Operations" },
+            "departments": {
+              "L": [
+                { "M": { "name": { "S": "Legal Administration & Secretarial" }, "skill_categories": { "L": [{ "S": "Administration & Research" }] } } },
+                { "M": { "name": { "S": "Paralegal & Legal Research" }, "skill_categories": { "L": [{ "S": "Administration & Research" }] } } },
+                { "M": { "name": { "S": "Compliance & Risk Management" }, "skill_categories": { "L": [{ "S": "Compliance & Risk" }] } } },
+                { "M": { "name": { "S": "Business Development & Marketing" }, "skill_categories": { "L": [{ "S": "Business Development" }] } } },
+                { "M": { "name": { "S": "Finance & Billing" }, "skill_categories": { "L": [{ "S": "Finance & Billing" }] } } },
+                { "M": { "name": { "S": "HR & People Management" }, "skill_categories": { "L": [{ "S": "HR & Staffing" }] } } }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "skill_categories": {
+      "L": [
+        {
+          "M": {
+            "category_name": { "S": "Legal Practice" },
+            "skills": { "L": [
+              { "S": "Contract Drafting & Negotiation" }, { "S": "Legal Research & Analysis" },
+              { "S": "Case Management" }, { "S": "Litigation Support & Court Bundles" },
+              { "S": "Due Diligence" }, { "S": "Mergers & Acquisitions" },
+              { "S": "Corporate Governance" }, { "S": "Employment Tribunal Representation" },
+              { "S": "IP Registration & Protection" }, { "S": "Land Registry & Conveyancing Process" },
+              { "S": "Family Court Proceedings" }, { "S": "Criminal Defence & Prosecution" },
+              { "S": "Wills, Trusts & Probate Administration" }, { "S": "Legal Project Management" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Advisory & Consulting" },
+            "skills": { "L": [
+              { "S": "Management Consulting Frameworks" }, { "S": "Financial Modelling & Valuation" },
+              { "S": "Tax Planning & Compliance" }, { "S": "Audit & Assurance" },
+              { "S": "Business Process Improvement" }, { "S": "IT Systems Implementation" },
+              { "S": "HR Policy & Strategy" }, { "S": "Change Management" },
+              { "S": "Project Management (Prince2, PMP)" }, { "S": "Data Analysis & Reporting" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Compliance & Risk" },
+            "skills": { "L": [
+              { "S": "Regulatory Compliance Monitoring" }, { "S": "AML & Financial Crime" },
+              { "S": "GDPR & Data Protection" }, { "S": "Risk Frameworks & Registers" },
+              { "S": "Internal Audit & Controls" }, { "S": "Policy Writing & Review" },
+              { "S": "FCA & SRA Regulation" }, { "S": "ISO Standards Implementation" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Administration & Research" },
+            "skills": { "L": [
+              { "S": "Case Management Systems (Clio, Solicitors)" }, { "S": "Legal Transcription" },
+              { "S": "Court Filing & Procedure" }, { "S": "Legal Billing (Time Recording)" },
+              { "S": "Document Management" }, { "S": "Legal Research Databases (Westlaw, LexisNexis)" },
+              { "S": "Diary & Deadline Management" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Business Development" },
+            "skills": { "L": [
+              { "S": "Pitch & Proposal Writing" }, { "S": "Client Relationship Management" },
+              { "S": "Networking & BD Strategy" }, { "S": "Tender & Panel Management" },
+              { "S": "Marketing & Thought Leadership" }, { "S": "CRM Systems" },
+              { "S": "Legal Directory Submissions (Chambers, Legal 500)" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Finance & Billing" },
+            "skills": { "L": [
+              { "S": "Client Billing & Invoicing" }, { "S": "Time Recording" },
+              { "S": "Budget Management" }, { "S": "Financial Reporting" },
+              { "S": "Accounts Payable & Receivable" }, { "S": "Payroll Administration" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "HR & Staffing" },
+            "skills": { "L": [
+              { "S": "Recruitment & Talent Sourcing" }, { "S": "Onboarding & Induction" },
+              { "S": "Performance Management" }, { "S": "Employee Relations" },
+              { "S": "Training Coordination" }, { "S": "Workforce Planning" }
+            ]}
+          }
+        }
+      ]
+    },
+    "default_task_types": { "L": [
+      { "S": "Contract Review" }, { "S": "Legal Research" }, { "S": "Client Meeting" },
+      { "S": "Court Filing" }, { "S": "Compliance Audit" }, { "S": "Due Diligence" }
+    ]}
+  },
+
+  {
+    "industry_id": { "S": "nonprofit" },
+    "industry_name": { "S": "Non-profit & Government" },
+    "department_groups": {
+      "L": [
+        {
+          "M": {
+            "group_name": { "S": "Programs & Services" },
+            "departments": {
+              "L": [
+                { "M": { "name": { "S": "Program Management & Delivery" }, "skill_categories": { "L": [{ "S": "Program & Policy" }] } } },
+                { "M": { "name": { "S": "Community Outreach & Engagement" }, "skill_categories": { "L": [{ "S": "Community & Outreach" }] } } },
+                { "M": { "name": { "S": "Research & Policy Analysis" }, "skill_categories": { "L": [{ "S": "Program & Policy" }] } } },
+                { "M": { "name": { "S": "Advocacy & Campaigns" }, "skill_categories": { "L": [{ "S": "Program & Policy" }] } } },
+                { "M": { "name": { "S": "Grants Management & Fundraising" }, "skill_categories": { "L": [{ "S": "Finance & Grants" }] } } },
+                { "M": { "name": { "S": "Volunteer Management & Coordination" }, "skill_categories": { "L": [{ "S": "Community & Outreach" }] } } }
+              ]
+            }
+          }
+        },
+        {
+          "M": {
+            "group_name": { "S": "Communications" },
+            "departments": {
+              "L": [
+                { "M": { "name": { "S": "PR & Media Relations" }, "skill_categories": { "L": [{ "S": "Communications & PR" }] } } },
+                { "M": { "name": { "S": "Digital Communications & Social Media" }, "skill_categories": { "L": [{ "S": "Communications & PR" }] } } },
+                { "M": { "name": { "S": "Marketing & Brand Management" }, "skill_categories": { "L": [{ "S": "Communications & PR" }] } } }
+              ]
+            }
+          }
+        },
+        {
+          "M": {
+            "group_name": { "S": "Operations & Compliance" },
+            "departments": {
+              "L": [
+                { "M": { "name": { "S": "Finance & Accounting" }, "skill_categories": { "L": [{ "S": "Finance & Grants" }] } } },
+                { "M": { "name": { "S": "HR & People Management" }, "skill_categories": { "L": [{ "S": "HR & Staffing" }] } } },
+                { "M": { "name": { "S": "Legal & Regulatory Compliance" }, "skill_categories": { "L": [{ "S": "Administration & IT" }] } } },
+                { "M": { "name": { "S": "IT & Digital Services" }, "skill_categories": { "L": [{ "S": "Administration & IT" }] } } }
+              ]
+            }
+          }
+        },
+        {
+          "M": {
+            "group_name": { "S": "Government Specific" },
+            "departments": {
+              "L": [
+                { "M": { "name": { "S": "Public Policy Development" }, "skill_categories": { "L": [{ "S": "Program & Policy" }] } } },
+                { "M": { "name": { "S": "Regulatory Affairs & Enforcement" }, "skill_categories": { "L": [{ "S": "Program & Policy" }] } } },
+                { "M": { "name": { "S": "Social Services & Benefits Administration" }, "skill_categories": { "L": [{ "S": "Program & Policy" }] } } },
+                { "M": { "name": { "S": "Emergency Management & Civil Protection" }, "skill_categories": { "L": [{ "S": "Program & Policy" }] } } }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "skill_categories": {
+      "L": [
+        {
+          "M": {
+            "category_name": { "S": "Program & Policy" },
+            "skills": { "L": [
+              { "S": "Project & Programme Management" }, { "S": "Grant Writing & Management" },
+              { "S": "Policy Research & Analysis" }, { "S": "Impact Measurement & Evaluation" },
+              { "S": "Theory of Change" }, { "S": "Logical Framework Development" },
+              { "S": "Community Needs Assessment" }, { "S": "Stakeholder Consultation" },
+              { "S": "Social Research Methods" }, { "S": "Public Affairs & Lobbying" },
+              { "S": "Advocacy & Campaigning Strategy" }, { "S": "Report Writing" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Community & Outreach" },
+            "skills": { "L": [
+              { "S": "Community Development" }, { "S": "Volunteer Recruitment & Management" },
+              { "S": "Partnership & Coalition Building" }, { "S": "Event Organisation" },
+              { "S": "Social Media Engagement" }, { "S": "Grassroots Campaigning" },
+              { "S": "Diversity, Equity & Inclusion (DEI)" },
+              { "S": "Beneficiary Support & Case Management" },
+              { "S": "Crisis Intervention" }, { "S": "Safeguarding & Child Protection" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Finance & Grants" },
+            "skills": { "L": [
+              { "S": "Charity Finance & Fund Accounting" }, { "S": "Grant Reporting" },
+              { "S": "Budget Management & Forecasting" }, { "S": "Donor Management (CRM)" },
+              { "S": "Fundraising Strategy" }, { "S": "Trust & Foundation Applications" },
+              { "S": "Corporate Partnerships & Sponsorship" }, { "S": "Gift Aid Administration" },
+              { "S": "Payroll & Financial Controls" }, { "S": "Audit & Compliance (Charity Commission)" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Communications & PR" },
+            "skills": { "L": [
+              { "S": "PR & Media Relations" }, { "S": "Press Release Writing" },
+              { "S": "Social Media Strategy & Management" }, { "S": "Content Creation & Blogging" },
+              { "S": "Email Marketing & Newsletters" }, { "S": "Annual Report Production" },
+              { "S": "Crisis Communications" }, { "S": "Campaign Management" },
+              { "S": "Stakeholder & Government Relations" }, { "S": "Digital Marketing" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Administration & IT" },
+            "skills": { "L": [
+              { "S": "Database & CRM Management (Salesforce, Raiser's Edge)" },
+              { "S": "Project Management Tools (Asana, Monday.com)" },
+              { "S": "IT Support & Systems Administration" }, { "S": "Data Analysis & Reporting" },
+              { "S": "Microsoft Office 365" }, { "S": "SharePoint & Intranet Management" },
+              { "S": "GDPR Compliance" }, { "S": "Document & Records Management" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "HR & Staffing" },
+            "skills": { "L": [
+              { "S": "Recruitment & Talent Acquisition" }, { "S": "Onboarding & Induction" },
+              { "S": "Performance Management" }, { "S": "Volunteer Management" },
+              { "S": "Training Design & Delivery" }, { "S": "Employee Relations" },
+              { "S": "Workforce Planning" }
+            ]}
+          }
+        }
+      ]
+    },
+    "default_task_types": { "L": [
+      { "S": "Program Delivery" }, { "S": "Grant Report" }, { "S": "Community Event" },
+      { "S": "Policy Brief" }, { "S": "Fundraising Campaign" }, { "S": "Volunteer Coordination" }
+    ]}
+  },
+
+  {
+    "industry_id": { "S": "other" },
+    "industry_name": { "S": "Other" },
+    "department_groups": {
+      "L": [
+        {
+          "M": {
+            "group_name": { "S": "Operations" },
+            "departments": {
+              "L": [
+                { "M": { "name": { "S": "General Operations" }, "skill_categories": { "L": [{ "S": "Operations & Admin" }] } } },
+                { "M": { "name": { "S": "Office Management & Administration" }, "skill_categories": { "L": [{ "S": "Operations & Admin" }] } } },
+                { "M": { "name": { "S": "Facilities & Maintenance" }, "skill_categories": { "L": [{ "S": "Operations & Admin" }] } } },
+                { "M": { "name": { "S": "Health & Safety" }, "skill_categories": { "L": [{ "S": "Operations & Admin" }] } } }
+              ]
+            }
+          }
+        },
+        {
+          "M": {
+            "group_name": { "S": "People" },
+            "departments": {
+              "L": [
+                { "M": { "name": { "S": "HR & Recruitment" }, "skill_categories": { "L": [{ "S": "HR & People" }] } } },
+                { "M": { "name": { "S": "Training & Development" }, "skill_categories": { "L": [{ "S": "HR & People" }] } } },
+                { "M": { "name": { "S": "Payroll & Benefits Administration" }, "skill_categories": { "L": [{ "S": "HR & People" }] } } }
+              ]
+            }
+          }
+        },
+        {
+          "M": {
+            "group_name": { "S": "Finance" },
+            "departments": {
+              "L": [
+                { "M": { "name": { "S": "Finance & Accounting" }, "skill_categories": { "L": [{ "S": "Finance & Accounting" }] } } },
+                { "M": { "name": { "S": "Bookkeeping" }, "skill_categories": { "L": [{ "S": "Finance & Accounting" }] } } },
+                { "M": { "name": { "S": "Procurement & Purchasing" }, "skill_categories": { "L": [{ "S": "Finance & Accounting" }] } } }
+              ]
+            }
+          }
+        },
+        {
+          "M": {
+            "group_name": { "S": "Customer Facing" },
+            "departments": {
+              "L": [
+                { "M": { "name": { "S": "Customer Service" }, "skill_categories": { "L": [{ "S": "Customer Service & Sales" }] } } },
+                { "M": { "name": { "S": "Sales & Business Development" }, "skill_categories": { "L": [{ "S": "Customer Service & Sales" }] } } },
+                { "M": { "name": { "S": "Marketing & Communications" }, "skill_categories": { "L": [{ "S": "Marketing & Communications" }] } } },
+                { "M": { "name": { "S": "Reception & Front of House" }, "skill_categories": { "L": [{ "S": "Customer Service & Sales" }] } } }
+              ]
+            }
+          }
+        },
+        {
+          "M": {
+            "group_name": { "S": "Technology" },
+            "departments": {
+              "L": [
+                { "M": { "name": { "S": "IT Support & Helpdesk" }, "skill_categories": { "L": [{ "S": "IT & Technology" }] } } },
+                { "M": { "name": { "S": "Data Entry & Administration" }, "skill_categories": { "L": [{ "S": "IT & Technology" }] } } },
+                { "M": { "name": { "S": "Digital & E-commerce" }, "skill_categories": { "L": [{ "S": "IT & Technology" }] } } }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "skill_categories": {
+      "L": [
+        {
+          "M": {
+            "category_name": { "S": "Operations & Admin" },
+            "skills": { "L": [
+              { "S": "Office Management" }, { "S": "Administrative Support" },
+              { "S": "Data Entry & Record Keeping" }, { "S": "Filing & Document Management" },
+              { "S": "Facilities Coordination" }, { "S": "Health & Safety Awareness" },
+              { "S": "Scheduling & Diary Management" }, { "S": "Travel & Event Coordination" },
+              { "S": "Procurement & Purchase Orders" }, { "S": "Inventory Management" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Finance & Accounting" },
+            "skills": { "L": [
+              { "S": "Bookkeeping" }, { "S": "Accounts Payable & Receivable" },
+              { "S": "Payroll Processing" }, { "S": "Budget Monitoring" },
+              { "S": "Financial Reporting" }, { "S": "VAT & Tax Returns" },
+              { "S": "Excel & Accounting Software (QuickBooks, Xero, Sage)" },
+              { "S": "Expense Management" }, { "S": "Bank Reconciliation" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Customer Service & Sales" },
+            "skills": { "L": [
+              { "S": "Customer Service & Relations" }, { "S": "Complaint Handling" },
+              { "S": "Sales & Lead Generation" }, { "S": "Account Management" },
+              { "S": "CRM Systems" }, { "S": "Cold Calling & Outreach" },
+              { "S": "Upselling & Cross-selling" }, { "S": "Negotiation" },
+              { "S": "Proposal & Quote Writing" }, { "S": "After-sales Support" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "IT & Technology" },
+            "skills": { "L": [
+              { "S": "IT Helpdesk & End User Support" }, { "S": "Microsoft Office 365" },
+              { "S": "Google Workspace" }, { "S": "Basic Networking & Troubleshooting" },
+              { "S": "Database Management" }, { "S": "CRM & ERP Systems" },
+              { "S": "Website Management (WordPress)" }, { "S": "E-commerce Platforms" },
+              { "S": "Social Media Management" }, { "S": "Email Marketing Tools" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "HR & People" },
+            "skills": { "L": [
+              { "S": "Recruitment & Talent Sourcing" }, { "S": "Interview & Selection" },
+              { "S": "Onboarding & Induction" }, { "S": "Employee Relations" },
+              { "S": "Performance Reviews" }, { "S": "Training Coordination" },
+              { "S": "HR Systems (BambooHR, Workday)" }, { "S": "Payroll Administration" },
+              { "S": "Absence & Leave Management" }, { "S": "Equality & Diversity" }
+            ]}
+          }
+        },
+        {
+          "M": {
+            "category_name": { "S": "Marketing & Communications" },
+            "skills": { "L": [
+              { "S": "Social Media Management" }, { "S": "Content Creation" },
+              { "S": "Email Marketing" }, { "S": "Basic Graphic Design (Canva)" },
+              { "S": "Website Content Management" }, { "S": "Newsletter Production" },
+              { "S": "Event Coordination" }, { "S": "PR & Press Releases" },
+              { "S": "Brand Guidelines Compliance" }, { "S": "Marketing Reporting" }
+            ]}
+          }
+        }
+      ]
+    },
+    "default_task_types": { "L": [
+      { "S": "General Task" }, { "S": "Meeting" }, { "S": "Report" },
+      { "S": "Training" }, { "S": "Review" }, { "S": "Admin Task" }
+    ]}
+  }
+]

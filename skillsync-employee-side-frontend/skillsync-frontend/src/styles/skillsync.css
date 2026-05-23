@@ -1,0 +1,486 @@
+/* SkillSync Employee Dashboard Custom Styles */
+
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+/* Animations */
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+    transform: translateX(-20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    transform: translateY(8px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeScale {
+  from {
+    transform: scale(0.96);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes bellRock {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(15deg);
+  }
+  75% {
+    transform: rotate(-15deg);
+  }
+}
+
+@keyframes badgeBounce {
+  0% {
+    transform: scale(0);
+  }
+  50% {
+    transform: scale(1.2);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 0.5;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes drawStroke {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes countUp {
+  from {
+    opacity: 0.5;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes greenFlash {
+  0%, 100% {
+    color: inherit;
+  }
+  50% {
+    color: #16a34a;
+  }
+}
+
+@keyframes slideIndicator {
+  from {
+    transform: translateX(var(--from-x));
+  }
+  to {
+    transform: translateX(var(--to-x));
+  }
+}
+
+@keyframes backdropFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 0.5;
+  }
+}
+
+@keyframes modalOpen {
+  from {
+    transform: scale(0.95);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes modalClose {
+  from {
+    transform: scale(1);
+    opacity: 1;
+  }
+  to {
+    transform: scale(0.97);
+    opacity: 0;
+  }
+}
+
+@keyframes dropdownOpen {
+  from {
+    transform: scale(0.95) translateY(-4px);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1) translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes shake {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  25% {
+    transform: translateX(-4px);
+  }
+  75% {
+    transform: translateX(4px);
+  }
+}
+
+@keyframes growBar {
+  from {
+    width: 0;
+  }
+}
+
+/* Animation classes */
+.animate-shimmer {
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite linear;
+}
+
+.animate-spin {
+  animation: spin 600ms linear infinite;
+}
+
+.animate-slide-in-left {
+  animation: slideInLeft 300ms ease-out both;
+}
+
+.animate-fade-up {
+  animation: fadeUp 200ms ease-out both;
+}
+
+.animate-fade-scale {
+  animation: fadeScale 200ms ease-out both;
+}
+
+.animate-bell-rock {
+  animation: bellRock 400ms ease-in-out 2;
+}
+
+.animate-badge-bounce {
+  animation: badgeBounce 300ms cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.animate-pulse-slow {
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.animate-draw-stroke {
+  animation: drawStroke 400ms ease-out forwards;
+}
+
+.animate-count-up {
+  animation: countUp 500ms ease-out;
+}
+
+.animate-green-flash {
+  animation: greenFlash 800ms ease-out;
+}
+
+.animate-backdrop-fade {
+  animation: backdropFadeIn 200ms ease-out both;
+}
+
+.animate-modal-open {
+  animation: modalOpen 250ms ease-out both;
+}
+
+.animate-modal-close {
+  animation: modalClose 180ms ease-out both;
+}
+
+.animate-dropdown-open {
+  animation: dropdownOpen 180ms ease-out both;
+}
+
+.animate-shake {
+  animation: shake 300ms ease-out;
+}
+
+.animate-grow-bar {
+  animation: growBar 800ms cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+/* Stagger delays */
+.stagger-50 {
+  animation-delay: 50ms;
+}
+
+.stagger-100 {
+  animation-delay: 100ms;
+}
+
+.stagger-150 {
+  animation-delay: 150ms;
+}
+
+.stagger-200 {
+  animation-delay: 200ms;
+}
+
+.stagger-250 {
+  animation-delay: 250ms;
+}
+
+/* Transition utilities */
+.transition-card {
+  transition: all 200ms ease;
+}
+
+.transition-button {
+  transition: all 150ms ease;
+}
+
+.transition-nav {
+  transition: all 150ms ease;
+}
+
+.transition-badge {
+  transition: all 200ms ease;
+}
+
+.transition-fast {
+  transition: all 80ms ease;
+}
+
+.transition-table {
+  transition: all 100ms ease;
+}
+
+/* Hover states */
+.card-hover:hover {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  border-color: #d0d0d0;
+}
+
+.button-primary:hover {
+  background-color: #1f1f1f;
+  transform: scale(1.01);
+}
+
+.button-primary:active {
+  transform: scale(0.98);
+}
+
+.button-outlined:hover {
+  border-color: #0a0a0a;
+  background-color: #f5f5f5;
+}
+
+.nav-item:hover {
+  background-color: rgba(255, 255, 255, 0.06);
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.nav-item-active {
+  background-color: rgba(255, 255, 255, 0.12);
+}
+
+.skill-badge:hover {
+  background-color: #0a0a0a;
+  color: #ffffff;
+}
+
+.table-row:hover {
+  background-color: #fafafa;
+}
+
+/* Custom scrollbar */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.1);
+  border-radius: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 0, 0, 0.2);
+}
+
+/* Loading spinner */
+.button-spinner {
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-top-color: #ffffff;
+  border-radius: 50%;
+  width: 16px;
+  height: 16px;
+  animation: spin 600ms linear infinite;
+}
+
+/* Capacity bar animation */
+.capacity-bar-fill {
+  animation: growBar 800ms cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+/* Match percentage counter */
+.match-counter {
+  animation: countUp 600ms ease-out both;
+}
+
+/* Viewport intersection trigger */
+.viewport-trigger {
+  opacity: 0;
+  transform: translateY(8px);
+}
+
+.viewport-trigger.in-view {
+  animation: fadeUp 300ms ease-out both;
+}
+
+/* My Skills Page Animations */
+@keyframes progress-bar {
+  from {
+    width: 0;
+  }
+}
+
+@keyframes pulse-dot {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.25;
+  }
+}
+
+@keyframes scale-in {
+  from {
+    transform: scale(0);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes accordion-down {
+  from {
+    max-height: 0;
+    opacity: 0;
+  }
+  to {
+    max-height: 500px;
+    opacity: 1;
+  }
+}
+
+@keyframes shake-subtle {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  20% {
+    transform: translateX(-2px);
+  }
+  40% {
+    transform: translateX(2px);
+  }
+  60% {
+    transform: translateX(-1px);
+  }
+  80% {
+    transform: translateX(1px);
+  }
+}
+
+@keyframes spin-slow {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-progress {
+  animation: progress-bar 700ms cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+.animate-pulse-dot {
+  animation: pulse-dot 2s ease-in-out infinite;
+}
+
+.animate-scale-in {
+  animation: scale-in 300ms cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+.animate-accordion-down {
+  animation: accordion-down 280ms ease-out both;
+  overflow: hidden;
+}
+
+.animate-shake:hover {
+  animation: shake-subtle 400ms ease-out;
+}
+
+.animate-spin-slow {
+  animation: spin-slow 2s linear infinite;
+}
+
+@keyframes slide-in-right {
+  from {
+    transform: translateX(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.animate-slide-in-right {
+  animation: slide-in-right 300ms ease-out both;
+}
