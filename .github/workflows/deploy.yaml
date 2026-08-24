@@ -43,6 +43,20 @@ jobs:
         working-directory: "Landing page"
         run: npm run build
 
+      - name: Inspect build output
+        working-directory: "Landing page"
+        run: |
+          echo "========================================"
+          echo "DIST DIRECTORY CONTENTS"
+          echo "========================================"
+          find dist -maxdepth 3 -type f -print
+
+          echo ""
+          echo "========================================"
+          echo "DIST INDEX.HTML"
+          echo "========================================"
+          cat dist/index.html
+
       - name: Setup Pages
         uses: actions/configure-pages@v5
 
