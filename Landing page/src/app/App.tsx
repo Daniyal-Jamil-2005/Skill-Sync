@@ -39,7 +39,7 @@ function LandingPage() {
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/Skill-Sync">
       <Routes>
         <Route path="/" element={<LandingPage />} />
         <Route path="/company-auth" element={<CompanyAuth />} />
