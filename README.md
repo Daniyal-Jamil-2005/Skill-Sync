@@ -4,6 +4,10 @@
 
 **SkillSync is an AI-powered workforce operating system that intelligently matches employees to tasks, balances workloads, and maximizes productivity across your organization.**
 
+*****************      A DEMO VERSION OF SKILL SYNC IS NOW LIVE AT https://daniyal-jamil-2005.github.io/Skill-Sync/  BE SURE TO CHECK IT OUT !!!!!!      **********************************************
+
+
+
 ## 🎯 What is SkillSync?
 
 SkillSync is an end-to-end platform designed to solve the critical workforce challenges:
